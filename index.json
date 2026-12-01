@@ -1,7 +1,7 @@
 {
  "name": "Lanxu Icons",
  "site": "https://lanxu-space.pages.dev",
- "updated": "2026-12-01T07:13:32.688Z",
+ "updated": "2026-12-01T07:52:40.795Z",
  "totalSets": 20,
  "totalIcons": 4267,
  "totalDropped": 6,
@@ -13,7 +13,6 @@
    "repositoryUrl": "https://github.com/ginibond/ginibond",
    "iconCount": 112,
    "subscribe": {
-    "jsdelivr": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/ginibond-character.json",
     "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/ginibond-character.json"
    }
   },
@@ -24,7 +23,6 @@
    "repositoryUrl": "https://github.com/ginibond/ginibond",
    "iconCount": 92,
    "subscribe": {
-    "jsdelivr": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/ginibond-ragebaby.json",
     "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/ginibond-ragebaby.json"
    }
   },
@@ -35,7 +33,6 @@
    "repositoryUrl": "https://github.com/ginibond/ginibond",
    "iconCount": 41,
    "subscribe": {
-    "jsdelivr": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/ginibond-cute-cartoon.json",
     "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/ginibond-cute-cartoon.json"
    }
   },
@@ -47,7 +44,6 @@
    "iconCount": 71,
    "dropped": 1,
    "subscribe": {
-    "jsdelivr": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/ginibond-airport.json",
     "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/ginibond-airport.json"
    }
   },
@@ -58,7 +54,6 @@
    "repositoryUrl": "https://github.com/ginibond/ginibond",
    "iconCount": 35,
    "subscribe": {
-    "jsdelivr": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/ginibond-qq-classic.json",
     "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/ginibond-qq-classic.json"
    }
   },
@@ -69,7 +64,6 @@
    "repositoryUrl": "https://github.com/ginibond/ginibond",
    "iconCount": 119,
    "subscribe": {
-    "jsdelivr": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/ginibond-contact.json",
     "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/ginibond-contact.json"
    }
   },
@@ -80,7 +74,6 @@
    "repositoryUrl": "https://github.com/ginibond/ginibond",
    "iconCount": 565,
    "subscribe": {
-    "jsdelivr": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/ginibond-forward.json",
     "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/ginibond-forward.json"
    }
   },
@@ -91,7 +84,6 @@
    "repositoryUrl": "https://github.com/ginibond/ginibond",
    "iconCount": 843,
    "subscribe": {
-    "jsdelivr": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/ginibond-collection.json",
     "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/ginibond-collection.json"
    }
   },
@@ -103,7 +95,6 @@
    "iconCount": 492,
    "dropped": 1,
    "subscribe": {
-    "jsdelivr": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/ginibond-emby.json",
     "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/ginibond-emby.json"
    }
   },
@@ -114,7 +105,6 @@
    "repositoryUrl": "https://github.com/Koolson/Qure",
    "iconCount": 310,
    "subscribe": {
-    "jsdelivr": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/qure-color.json",
     "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/qure-color.json"
    }
   },
@@ -125,7 +115,6 @@
    "repositoryUrl": "https://github.com/Koolson/Qure",
    "iconCount": 319,
    "subscribe": {
-    "jsdelivr": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/qure-light.json",
     "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/qure-light.json"
    }
   },
@@ -136,7 +125,6 @@
    "repositoryUrl": "https://github.com/Koolson/Qure",
    "iconCount": 347,
    "subscribe": {
-    "jsdelivr": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/qure-mini.json",
     "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/qure-mini.json"
    }
   },
@@ -147,7 +135,6 @@
    "repositoryUrl": "https://github.com/Orz-3/mini",
    "iconCount": 60,
    "subscribe": {
-    "jsdelivr": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/orz3-mini-color.json",
     "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/orz3-mini-color.json"
    }
   },
@@ -158,7 +145,6 @@
    "repositoryUrl": "https://github.com/Orz-3/mini",
    "iconCount": 10,
    "subscribe": {
-    "jsdelivr": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/orz3-mini-plus.json",
     "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/orz3-mini-plus.json"
    }
   },
@@ -169,7 +155,6 @@
    "repositoryUrl": "https://github.com/Orz-3/mini",
    "iconCount": 86,
    "subscribe": {
-    "jsdelivr": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/orz3-mini.json",
     "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/orz3-mini.json"
    }
   },
@@ -180,7 +165,6 @@
    "repositoryUrl": "https://github.com/Orz-3/face",
    "iconCount": 24,
    "subscribe": {
-    "jsdelivr": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/orz3-face.json",
     "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/orz3-face.json"
    }
   },
@@ -191,7 +175,6 @@
    "repositoryUrl": "https://github.com/tugepaopao/Image-Storage",
    "iconCount": 125,
    "subscribe": {
-    "jsdelivr": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/tugepaopao-cute.json",
     "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/tugepaopao-cute.json"
    }
   },
@@ -203,7 +186,6 @@
    "iconCount": 114,
    "dropped": 3,
    "subscribe": {
-    "jsdelivr": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/whatsinstash.json",
     "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/whatsinstash.json"
    }
   },
@@ -215,7 +197,6 @@
    "iconCount": 378,
    "dropped": 1,
    "subscribe": {
-    "jsdelivr": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/semporia.json",
     "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/semporia.json"
    }
   },
@@ -226,7 +207,6 @@
    "repositoryUrl": "https://github.com/Twoandz9/TheMagic-Icons",
    "iconCount": 124,
    "subscribe": {
-    "jsdelivr": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/themagic.json",
     "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/themagic.json"
    }
   }

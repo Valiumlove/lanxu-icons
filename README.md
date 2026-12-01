@@ -13,7 +13,30 @@
 ## 图标集清单
 
 <!-- SETS:START -->
-（首次构建后自动生成）
+| 图标集 | 原作者 | 图标数 | 订阅链接 |
+| --- | --- | ---: | --- |
+| 动漫人物 | ginibond | 112 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/ginibond-character.json) |
+| RageBaby | ginibond | 92 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/ginibond-ragebaby.json) |
+| 可爱动漫 | ginibond | 41 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/ginibond-cute-cartoon.json) |
+| 机场图标 | ginibond | 71 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/ginibond-airport.json) |
+| QQ经典 | ginibond | 35 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/ginibond-qq-classic.json) |
+| 百变猪猪侠 | ginibond | 119 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/ginibond-contact.json) |
+| Forward | ginibond | 565 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/ginibond-forward.json) |
+| 合集 | ginibond | 843 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/ginibond-collection.json) |
+| Emby | ginibond | 492 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/ginibond-emby.json) |
+| Qure 彩色 | Koolson/Qure | 310 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/qure-color.json) |
+| Qure 浅色 | Koolson/Qure | 319 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/qure-light.json) |
+| Qure Mini | Koolson/Qure | 347 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/qure-mini.json) |
+| Orz-3 彩色 A | Orz-3/mini | 60 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/orz3-mini-color.json) |
+| Orz-3 彩色 B | Orz-3/mini | 10 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/orz3-mini-plus.json) |
+| Orz-3 彩色 C | Orz-3/mini | 86 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/orz3-mini.json) |
+| Orz-3 表情 | Orz-3/face | 24 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/orz3-face.json) |
+| tugepaopao 可爱 | tugepaopao/Image-Storage | 125 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/tugepaopao-cute.json) |
+| WHATSINStash | shindgewongxj/WHATSINStash | 114 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/whatsinstash.json) |
+| Semporia 手绘 | Semporia/Hand-Painted-icon | 378 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/semporia.json) |
+| TheMagic | Twoandz9/TheMagic-Icons | 124 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/themagic.json) |
+
+共 20 套、4267 个图标 · 更新于 2026-12-01
 <!-- SETS:END -->
 
 ## 同步与完整性

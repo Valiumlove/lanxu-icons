@@ -3,459 +3,459 @@
  "icons": [
   {
    "name": "StashFlight",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/stashflight.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/stashflight.png"
   },
   {
    "name": "$tash",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/%24tash.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/%24tash.png"
   },
   {
    "name": "Loon",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/loon.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/loon.png"
   },
   {
    "name": "Friestash",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/friestash.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/friestash.png"
   },
   {
    "name": "Select",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/select.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/select.png"
   },
   {
    "name": "Fallback",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/fallback.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/fallback.png"
   },
   {
    "name": "Load Balance",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/loadbalance.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/loadbalance.png"
   },
   {
    "name": "URL Test",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/urltest.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/urltest.png"
   },
   {
    "name": "Relay",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/relay.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/relay.png"
   },
   {
    "name": "Statue of Liberty",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/statueofliberty.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/statueofliberty.png"
   },
   {
    "name": "Obelisco de Buenos Aires",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/obeliscodebuenosaires.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/obeliscodebuenosaires.png"
   },
   {
    "name": "White House",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/thewhitehouse.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/thewhitehouse.png"
   },
   {
    "name": "Sydney Opera House",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/sydneyoperahouse.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/sydneyoperahouse.png"
   },
   {
    "name": "Taipei 101",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/taipei101.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/taipei101.png"
   },
   {
    "name": "Petronas Towers",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/petronastowers.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/petronastowers.png"
   },
   {
    "name": "Federal Assembly",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/thefederalassembly.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/thefederalassembly.png"
   },
   {
    "name": "Ruins of Saint Pauls",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/ruinsofsaintpauls.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/ruinsofsaintpauls.png"
   },
   {
    "name": "Chiang Kai-Shek Memorial House",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/chiangkaishekmemorialhouse.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/chiangkaishekmemorialhouse.png"
   },
   {
    "name": "Merlion",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/merlion.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/merlion.png"
   },
   {
    "name": "Saint Basil's Cathedral",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/saintbasilscathedral.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/saintbasilscathedral.png"
   },
   {
    "name": "Gyeongbokgung Palace",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/gyeongbokgungpalace.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/gyeongbokgungpalace.png"
   },
   {
    "name": "Eiffel Tower",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/eiffeltower.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/eiffeltower.png"
   },
   {
    "name": "Skylines",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/skylines.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/skylines.png"
   },
   {
    "name": "National Monument",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/nationalmonument.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/nationalmonument.png"
   },
   {
    "name": "Leaning Tower of Pisa",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/leaningtowerofpisa.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/leaningtowerofpisa.png"
   },
   {
    "name": "Torri",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/torii.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/torii.png"
   },
   {
    "name": "Taj Mahal",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/tajmahal.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/tajmahal.png"
   },
   {
    "name": "Colosseum",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/colosseum.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/colosseum.png"
   },
   {
    "name": "Brandenburg Gate",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/brandenburggate.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/brandenburggate.png"
   },
   {
    "name": "Great Wall",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/thegreatwall.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/thegreatwall.png"
   },
   {
    "name": "CN Tower",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/cntower.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/cntower.png"
   },
   {
    "name": "Christ the Redeemer",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/christtheredeemer.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/christtheredeemer.png"
   },
   {
    "name": "Big Ben",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/bigben.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/bigben.png"
   },
   {
    "name": "London Eye",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/londoneye.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/londoneye.png"
   },
   {
    "name": "Stone Henge",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/stonehenge.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/stonehenge.png"
   },
   {
    "name": "Apple",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/apple.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/apple.png"
   },
   {
    "name": "Apple Spring Loaded",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/applespringloaded.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/applespringloaded.png"
   },
   {
    "name": "Apple WWDC23",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/applewwdc23.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/applewwdc23.png"
   },
   {
    "name": "Apple Books",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/applebooks.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/applebooks.png"
   },
   {
    "name": "Apple Music",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/applemusic.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/applemusic.png"
   },
   {
    "name": "Apple News",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/applenews.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/applenews.png"
   },
   {
    "name": "Apple Arcade",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/applearcade.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/applearcade.png"
   },
   {
    "name": "Apple Game Center",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/applegamecenter.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/applegamecenter.png"
   },
   {
    "name": "Apple iCloud",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/appleicloud.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/appleicloud.png"
   },
   {
    "name": "Apple Mail",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/applemail.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/applemail.png"
   },
   {
    "name": "Apple Messages",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/applemessages.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/applemessages.png"
   },
   {
    "name": "Apple FaceTime",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/applefacetime.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/applefacetime.png"
   },
   {
    "name": "Apple Safari",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/applesafari.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/applesafari.png"
   },
   {
    "name": "Apple App Store",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/appleappstore.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/appleappstore.png"
   },
   {
    "name": "Apple iTunes Store",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/appleitunesstore.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/appleitunesstore.png"
   },
   {
    "name": "Apple Home",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/applehome.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/applehome.png"
   },
   {
    "name": "Apple Wallet",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/applewallet.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/applewallet.png"
   },
   {
    "name": "Adguard",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/adguard.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/adguard.png"
   },
   {
    "name": "Anthropic",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/anthropic.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/anthropic.png"
   },
   {
    "name": "Baidu",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/baidu.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/baidu.png"
   },
   {
    "name": "Bilibili",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/bilibili.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/bilibili.png"
   },
   {
    "name": "Bilibili TV",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/bilibilitv.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/bilibilitv.png"
   },
   {
    "name": "Bing",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/bing.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/bing.png"
   },
   {
    "name": "Disney+",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/disneyplus.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/disneyplus.png"
   },
   {
    "name": "Google",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/google.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/google.png"
   },
   {
    "name": "Hulu",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/hulu.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/hulu.png"
   },
   {
    "name": "LinkedIn",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/linkedin.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/linkedin.png"
   },
   {
    "name": "Meta",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/meta.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/meta.png"
   },
   {
    "name": "Microsoft",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/microsoft.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/microsoft.png"
   },
   {
    "name": "Netflix",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/netflix.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/netflix.png"
   },
   {
    "name": "Open AI",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/openai.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/openai.png"
   },
   {
    "name": "Play Station",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/playstation.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/playstation.png"
   },
   {
    "name": "Prime Video",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/primevideo.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/primevideo.png"
   },
   {
    "name": "Spotify",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/spotify.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/spotify.png"
   },
   {
    "name": "Switch",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/switch.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/switch.png"
   },
   {
    "name": "Telegram",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/telegram.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/telegram.png"
   },
   {
    "name": "Tencent",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/tencent.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/tencent.png"
   },
   {
    "name": "Threads",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/threads.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/threads.png"
   },
   {
    "name": "Tinder",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/tinder.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/tinder.png"
   },
   {
    "name": "TikTok",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/tiktok.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/tiktok.png"
   },
   {
    "name": "Twitch",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/twitch.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/twitch.png"
   },
   {
    "name": "Twitter",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/twitter.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/twitter.png"
   },
   {
    "name": "WeChat",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/wechat.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/wechat.png"
   },
   {
    "name": "Weibo",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/weibo.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/weibo.png"
   },
   {
    "name": "X",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/x.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/x.png"
   },
   {
    "name": "XBOX",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/xbox.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/xbox.png"
   },
   {
    "name": "YouTube",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/youtube.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/youtube.png"
   },
   {
    "name": "Zhihu",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/zhihu.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/zhihu.png"
   },
   {
    "name": "AWS",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/aws.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/aws.png"
   },
   {
    "name": "Azure",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/azure.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/azure.png"
   },
   {
    "name": "Cisco",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/cisco.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/cisco.png"
   },
   {
    "name": "Cloudflare",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/cloudflare.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/cloudflare.png"
   },
   {
    "name": "GCP",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/gcp.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/gcp.png"
   },
   {
    "name": "Oracle",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/oracle.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/oracle.png"
   },
   {
    "name": "Tecent Cloud",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/tencentcloud.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/tencentcloud.png"
   },
   {
    "name": "Atomlantis Cloud",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/atomlantiscloud.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/atomlantiscloud.png"
   },
   {
    "name": "Blinkload",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/blinkload.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/blinkload.png"
   },
   {
    "name": "Blinkload B",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/blinkloadB.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/blinkloadB.png"
   },
   {
    "name": "DegYax 1",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/degyax1.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/degyax1.png"
   },
   {
    "name": "DegYax 2",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/degyax2.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/degyax2.png"
   },
   {
    "name": "DegYax 3",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/degyax3.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/degyax3.png"
   },
   {
    "name": "Dler Cloud",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/dlercloud.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/dlercloud.png"
   },
   {
    "name": "FishChips",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/fishchips.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/fishchips.png"
   },
   {
    "name": "FishChips Official",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/fishchips0.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/fishchips0.png"
   },
   {
    "name": "GLaDos",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/glados.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/glados.png"
   },
   {
    "name": "InfiniPort",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/infiniport.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/infiniport.png"
   },
   {
    "name": "Perfect Link",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/perfectlink.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/perfectlink.png"
   },
   {
    "name": "Texon",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/texon.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/texon.png"
   },
   {
    "name": "Texon Head",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/texonhead.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/texonhead.png"
   },
   {
    "name": "Texon's Lab",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/texonslab.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/texonslab.png"
   },
   {
    "name": "V2Tun",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/v2tun.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/v2tun.png"
   },
   {
    "name": "WARP",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/warp.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/warp.png"
   },
   {
    "name": "WARP Comet",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/warpcomet.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/warpcomet.png"
   },
   {
    "name": "WireGuard",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/wireguard.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/wireguard.png"
   },
   {
    "name": "Riot Games",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/riotgames.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/riotgames.png"
   },
   {
    "name": "BetaHub",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/betahub.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/betahub.png"
   },
   {
    "name": "iRingo",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/iringo.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/iringo.png"
   },
   {
    "name": "Sub-Store",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/substore.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/substore.png"
   },
   {
    "name": "Hogwarts",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/whatsinstash/hogwarts.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/whatsinstash/hogwarts.png"
   }
  ]
 }

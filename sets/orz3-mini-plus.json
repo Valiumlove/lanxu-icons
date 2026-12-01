@@ -3,43 +3,43 @@
  "icons": [
   {
    "name": "Personal",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/orz3-mini-plus/Personal.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/orz3-mini-plus/Personal.png"
   },
   {
    "name": "Team",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/orz3-mini-plus/Team.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/orz3-mini-plus/Team.png"
   },
   {
    "name": "Enterprise",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/orz3-mini-plus/Enterprise.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/orz3-mini-plus/Enterprise.png"
   },
   {
    "name": "Piao",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/orz3-mini-plus/Piao.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/orz3-mini-plus/Piao.png"
   },
   {
    "name": "RIP",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/orz3-mini-plus/RIP.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/orz3-mini-plus/RIP.png"
   },
   {
    "name": "SS",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/orz3-mini-plus/SS.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/orz3-mini-plus/SS.png"
   },
   {
    "name": "SSR",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/orz3-mini-plus/SSR.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/orz3-mini-plus/SSR.png"
   },
   {
    "name": "V2aray",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/orz3-mini-plus/V2ray.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/orz3-mini-plus/V2ray.png"
   },
   {
    "name": "Trojan",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/orz3-mini-plus/Trojan.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/orz3-mini-plus/Trojan.png"
   },
   {
    "name": "Vpn",
-   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/orz3-mini-plus/Vpn.png"
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/orz3-mini-plus/Vpn.png"
   }
  ]
 }

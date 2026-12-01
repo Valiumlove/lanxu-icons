@@ -1,13 +1,14 @@
-// Lanxu Icons 镜像构建脚本 v2（零依赖，Node 18+）
+// Lanxu Icons 镜像构建脚本 v3（零依赖，Node 18+）
 // v2 变更：单个图标下载失败改为跳过并计数（上游 JSON 里存在失效图片链接时整套不再陪葬）；
 //         单套失败率超过 10% 仍整套保留旧版，防止把源站故障误判为死链；
 //         启动时清理 icons/.tmp-* 残留，失败时也清理本套临时目录。
+// v3 变更：生成的图标与订阅链接全部改用 raw.githubusercontent.com 直链（不再用 jsDelivr 的 @main 形式）。
 import { readFile, writeFile, mkdir, readdir, rm } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
 const ROOT = process.cwd();
 const REPO = 'Valiumlove/lanxu-icons';
-const CDN = `https://cdn.jsdelivr.net/gh/${REPO}@main`;
+const RAW = `https://raw.githubusercontent.com/${REPO}/main`;
 const CONCURRENCY = 8;
 const RETRIES = 3;
 async function fetchBuf(url, timeoutMs = 45000) {
@@ -82,7 +83,7 @@ for (const set of sets) {
     const { rename } = await import('node:fs/promises');
     await rename(tmpDir, dir);
     const outIcons = [];
-    icons.forEach((ic, i) => { if (!failedIdx.has(i)) outIcons.push({ name: String(ic.name ?? ''), url: `${CDN}/icons/${set.id}/${encodeURIComponent(files[i])}` }); });
+    icons.forEach((ic, i) => { if (!failedIdx.has(i)) outIcons.push({ name: String(ic.name ?? ''), url: `${RAW}/icons/${set.id}/${encodeURIComponent(files[i])}` }); });
     const out = { name: set.name, icons: outIcons };
     await writeFile(path.join(ROOT, 'sets', `${set.id}.json`), JSON.stringify(out, null, 1) + '\n');
     results.push({ ...set, ok: true, count: outIcons.length, dropped: failures.length });
@@ -97,12 +98,12 @@ for (const set of sets) {
   }
 }
 const okSets = results.filter(r => r.ok || r.carriedOver);
-const index = { name: 'Lanxu Icons', site: 'https://lanxu-space.pages.dev', updated: new Date().toISOString(), totalSets: okSets.length, totalIcons: okSets.reduce((a, r) => a + r.count, 0), totalDropped: okSets.reduce((a, r) => a + (r.dropped || 0), 0), sets: okSets.map(r => ({ id: r.id, name: r.name, author: r.author, repositoryUrl: r.repositoryUrl, iconCount: r.count, ...(r.dropped ? { dropped: r.dropped } : {}), subscribe: { jsdelivr: `${CDN}/sets/${r.id}.json`, raw: `https://raw.githubusercontent.com/${REPO}/main/sets/${r.id}.json` } })) };
+const index = { name: 'Lanxu Icons', site: 'https://lanxu-space.pages.dev', updated: new Date().toISOString(), totalSets: okSets.length, totalIcons: okSets.reduce((a, r) => a + r.count, 0), totalDropped: okSets.reduce((a, r) => a + (r.dropped || 0), 0), sets: okSets.map(r => ({ id: r.id, name: r.name, author: r.author, repositoryUrl: r.repositoryUrl, iconCount: r.count, ...(r.dropped ? { dropped: r.dropped } : {}), subscribe: { raw: `${RAW}/sets/${r.id}.json` } })) };
 await writeFile(path.join(ROOT, 'index.json'), JSON.stringify(index, null, 1) + '\n');
 const readmePath = path.join(ROOT, 'README.md');
 if (existsSync(readmePath)) {
   const md = await readFile(readmePath, 'utf8');
-  const rows = okSets.map(r => `| ${r.name} | ${r.author} | ${r.count} | [jsDelivr](${CDN}/sets/${r.id}.json) · [raw](https://raw.githubusercontent.com/${REPO}/main/sets/${r.id}.json) |`).join('\n');
+  const rows = okSets.map(r => `| ${r.name} | ${r.author} | ${r.count} | [订阅链接](${RAW}/sets/${r.id}.json) |`).join('\n');
   const table = `| 图标集 | 原作者 | 图标数 | 订阅链接 |\n| --- | --- | ---: | --- |\n${rows}\n\n共 ${index.totalSets} 套、${index.totalIcons} 个图标 · 更新于 ${index.updated.slice(0, 10)}`;
   const replaced = md.replace(/<!-- SETS:START -->[\s\S]*?<!-- SETS:END -->/, `<!-- SETS:START -->\n${table}\n<!-- SETS:END -->`);
   if (replaced !== md) await writeFile(readmePath, replaced);

@@ -13,7 +13,26 @@
 ## 图标集清单
 
 <!-- SETS:START -->
-（首次构建后自动生成）
+| 图标集 | 原作者 | 图标数 | 订阅链接 |
+| --- | --- | ---: | --- |
+| 动漫人物 | ginibond | 112 | [jsDelivr](https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/ginibond-character.json) · [raw](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/ginibond-character.json) |
+| RageBaby | ginibond | 92 | [jsDelivr](https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/ginibond-ragebaby.json) · [raw](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/ginibond-ragebaby.json) |
+| 可爱动漫 | ginibond | 41 | [jsDelivr](https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/ginibond-cute-cartoon.json) · [raw](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/ginibond-cute-cartoon.json) |
+| QQ经典 | ginibond | 35 | [jsDelivr](https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/ginibond-qq-classic.json) · [raw](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/ginibond-qq-classic.json) |
+| 百变猪猪侠 | ginibond | 119 | [jsDelivr](https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/ginibond-contact.json) · [raw](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/ginibond-contact.json) |
+| Forward | ginibond | 565 | [jsDelivr](https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/ginibond-forward.json) · [raw](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/ginibond-forward.json) |
+| 合集 | ginibond | 843 | [jsDelivr](https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/ginibond-collection.json) · [raw](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/ginibond-collection.json) |
+| Qure 彩色 | Koolson/Qure | 310 | [jsDelivr](https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/qure-color.json) · [raw](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/qure-color.json) |
+| Qure 浅色 | Koolson/Qure | 319 | [jsDelivr](https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/qure-light.json) · [raw](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/qure-light.json) |
+| Qure Mini | Koolson/Qure | 347 | [jsDelivr](https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/qure-mini.json) · [raw](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/qure-mini.json) |
+| Orz-3 彩色 A | Orz-3/mini | 60 | [jsDelivr](https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/orz3-mini-color.json) · [raw](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/orz3-mini-color.json) |
+| Orz-3 彩色 B | Orz-3/mini | 10 | [jsDelivr](https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/orz3-mini-plus.json) · [raw](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/orz3-mini-plus.json) |
+| Orz-3 彩色 C | Orz-3/mini | 86 | [jsDelivr](https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/orz3-mini.json) · [raw](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/orz3-mini.json) |
+| Orz-3 表情 | Orz-3/face | 24 | [jsDelivr](https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/orz3-face.json) · [raw](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/orz3-face.json) |
+| tugepaopao 可爱 | tugepaopao/Image-Storage | 125 | [jsDelivr](https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/tugepaopao-cute.json) · [raw](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/tugepaopao-cute.json) |
+| TheMagic | Twoandz9/TheMagic-Icons | 124 | [jsDelivr](https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/themagic.json) · [raw](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/themagic.json) |
+
+共 16 套、3212 个图标 · 更新于 2026-12-01
 <!-- SETS:END -->
 
 ## 同步与完整性

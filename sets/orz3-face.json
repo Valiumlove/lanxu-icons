@@ -1,0 +1,101 @@
+{
+ "name": "Orz-3 表情",
+ "icons": [
+  {
+   "name": "Global",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/orz3-face/Global.png"
+  },
+  {
+   "name": "China",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/orz3-face/China.png"
+  },
+  {
+   "name": "Bilibili",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/orz3-face/Bili.png"
+  },
+  {
+   "name": "YouTube",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/orz3-face/YouTube.png"
+  },
+  {
+   "name": "Final",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/orz3-face/Final.png"
+  },
+  {
+   "name": "Apple",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/orz3-face/Apple.png"
+  },
+  {
+   "name": "Message",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/orz3-face/Message.png"
+  },
+  {
+   "name": "Netflix",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/orz3-face/Netflix.png"
+  },
+  {
+   "name": "Music",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/orz3-face/Music.png"
+  },
+  {
+   "name": "Netease",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/orz3-face/Netease.png"
+  },
+  {
+   "name": "Static",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/orz3-face/Static.png"
+  },
+  {
+   "name": "Auto",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/orz3-face/Auto.png"
+  },
+  {
+   "name": "Game",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/orz3-face/Game.png"
+  },
+  {
+   "name": "Scholar",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/orz3-face/Scholar.png"
+  },
+  {
+   "name": "HK",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/orz3-face/HK.png"
+  },
+  {
+   "name": "MO",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/orz3-face/MO.png"
+  },
+  {
+   "name": "TW",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/orz3-face/TW.png"
+  },
+  {
+   "name": "CN",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/orz3-face/CN.png"
+  },
+  {
+   "name": "UN",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/orz3-face/UN.png"
+  },
+  {
+   "name": "UK",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/orz3-face/UK.png"
+  },
+  {
+   "name": "US",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/orz3-face/US.png"
+  },
+  {
+   "name": "JP",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/orz3-face/JP.png"
+  },
+  {
+   "name": "KR",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/orz3-face/KR.png"
+  },
+  {
+   "name": "SG",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/orz3-face/SG.png"
+  }
+ ]
+}

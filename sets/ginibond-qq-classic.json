@@ -1,0 +1,145 @@
+{
+ "name": "QQ经典",
+ "icons": [
+  {
+   "name": "01",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-qq-classic/01.png"
+  },
+  {
+   "name": "02",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-qq-classic/02.png"
+  },
+  {
+   "name": "03",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-qq-classic/03.png"
+  },
+  {
+   "name": "05",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-qq-classic/05.png"
+  },
+  {
+   "name": "06",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-qq-classic/06.png"
+  },
+  {
+   "name": "07",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-qq-classic/07.png"
+  },
+  {
+   "name": "08",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-qq-classic/08.png"
+  },
+  {
+   "name": "09",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-qq-classic/09.png"
+  },
+  {
+   "name": "10",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-qq-classic/10.png"
+  },
+  {
+   "name": "11",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-qq-classic/11.png"
+  },
+  {
+   "name": "12",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-qq-classic/12.png"
+  },
+  {
+   "name": "13",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-qq-classic/13.png"
+  },
+  {
+   "name": "14",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-qq-classic/14.png"
+  },
+  {
+   "name": "15",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-qq-classic/15.png"
+  },
+  {
+   "name": "16",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-qq-classic/16.png"
+  },
+  {
+   "name": "17",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-qq-classic/17.png"
+  },
+  {
+   "name": "18",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-qq-classic/18.png"
+  },
+  {
+   "name": "19",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-qq-classic/19.png"
+  },
+  {
+   "name": "20",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-qq-classic/20.png"
+  },
+  {
+   "name": "21",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-qq-classic/21.png"
+  },
+  {
+   "name": "22",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-qq-classic/22.png"
+  },
+  {
+   "name": "23",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-qq-classic/23.png"
+  },
+  {
+   "name": "24",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-qq-classic/24.png"
+  },
+  {
+   "name": "25",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-qq-classic/25.png"
+  },
+  {
+   "name": "26",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-qq-classic/26.png"
+  },
+  {
+   "name": "27",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-qq-classic/27.png"
+  },
+  {
+   "name": "28",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-qq-classic/28.png"
+  },
+  {
+   "name": "29",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-qq-classic/29.png"
+  },
+  {
+   "name": "30",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-qq-classic/30.png"
+  },
+  {
+   "name": "31",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-qq-classic/31.png"
+  },
+  {
+   "name": "32",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-qq-classic/32.png"
+  },
+  {
+   "name": "33",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-qq-classic/33.png"
+  },
+  {
+   "name": "34",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-qq-classic/34.png"
+  },
+  {
+   "name": "35",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-qq-classic/35.png"
+  },
+  {
+   "name": "QQ_Classic",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-qq-classic/QQ_Classic.png"
+  }
+ ]
+}

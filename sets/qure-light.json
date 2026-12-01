@@ -1,0 +1,1281 @@
+{
+ "name": "Qure 浅色",
+ "icons": [
+  {
+   "name": "Frog.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Frog.png"
+  },
+  {
+   "name": "Blackhole.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Blackhole.png"
+  },
+  {
+   "name": "TAG.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/TAG.png"
+  },
+  {
+   "name": "Bamboo.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Bamboo.png"
+  },
+  {
+   "name": "Cat.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Cat.png"
+  },
+  {
+   "name": "Lambda.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Lambda.png"
+  },
+  {
+   "name": "Panda.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Panda.png"
+  },
+  {
+   "name": "SSL.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/SSL.png"
+  },
+  {
+   "name": "Luffy.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Luffy.png"
+  },
+  {
+   "name": "Nfcloud.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Nfcloud.png"
+  },
+  {
+   "name": "Catnet.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Catnet.png"
+  },
+  {
+   "name": "5iTV.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/5iTV.png"
+  },
+  {
+   "name": "aaex.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/aaex.png"
+  },
+  {
+   "name": "AbemaTV.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/AbemaTV.png"
+  },
+  {
+   "name": "AbemaTV_Letter.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/AbemaTV_Letter.png"
+  },
+  {
+   "name": "AdBlack.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/AdBlack.png"
+  },
+  {
+   "name": "Advertising.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Advertising.png"
+  },
+  {
+   "name": "AdWhite.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/AdWhite.png"
+  },
+  {
+   "name": "AIA.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/AIA.png"
+  },
+  {
+   "name": "AIA_Letter.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/AIA_Letter.png"
+  },
+  {
+   "name": "Airport.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Airport.png"
+  },
+  {
+   "name": "Alibaba.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Alibaba.png"
+  },
+  {
+   "name": "Alibaba_Cloud.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Alibaba_Cloud.png"
+  },
+  {
+   "name": "All4.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/All4.png"
+  },
+  {
+   "name": "AmyTelecom.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/AmyTelecom.png"
+  },
+  {
+   "name": "AmyTelecom_1.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/AmyTelecom_1.png"
+  },
+  {
+   "name": "Apol.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Apol.png"
+  },
+  {
+   "name": "Apple.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Apple.png"
+  },
+  {
+   "name": "Apple_Fitness+.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Apple_Fitness%2B.png"
+  },
+  {
+   "name": "Apple_Fitness.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Apple_Fitness.png"
+  },
+  {
+   "name": "Apple_Mail.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Apple_Mail.png"
+  },
+  {
+   "name": "Apple_Music.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Apple_Music.png"
+  },
+  {
+   "name": "Apple_News.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Apple_News.png"
+  },
+  {
+   "name": "Apple_TV.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Apple_TV.png"
+  },
+  {
+   "name": "Apple_TV_Plus.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Apple_TV_Plus.png"
+  },
+  {
+   "name": "Apple_Update.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Apple_Update.png"
+  },
+  {
+   "name": "App_Store.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/App_Store.png"
+  },
+  {
+   "name": "Area.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Area.png"
+  },
+  {
+   "name": "ARK.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/ARK.png"
+  },
+  {
+   "name": "Auto.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Auto.png"
+  },
+  {
+   "name": "Available.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Available.png"
+  },
+  {
+   "name": "Available_Alt.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Available_Alt.png"
+  },
+  {
+   "name": "AWS.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/AWS.png"
+  },
+  {
+   "name": "Azure.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Azure.png"
+  },
+  {
+   "name": "Back.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Back.png"
+  },
+  {
+   "name": "Bahamut.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Bahamut.png"
+  },
+  {
+   "name": "Baidu_Cloud.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Baidu_Cloud.png"
+  },
+  {
+   "name": "BBC_iPlayer.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/BBC_iPlayer.png"
+  },
+  {
+   "name": "BBTEC.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/BBTEC.png"
+  },
+  {
+   "name": "BGP.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/BGP.png"
+  },
+  {
+   "name": "bilibili.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/bilibili.png"
+  },
+  {
+   "name": "Blinkload.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Blinkload.png"
+  },
+  {
+   "name": "Blinkload_B.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Blinkload_B.png"
+  },
+  {
+   "name": "Blinkload_SS.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Blinkload_SS.png"
+  },
+  {
+   "name": "Blinkload_V2Ray.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Blinkload_V2Ray.png"
+  },
+  {
+   "name": "Bookpedia.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Bookpedia.png"
+  },
+  {
+   "name": "BosLife.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/BosLife.png"
+  },
+  {
+   "name": "BosLife_Letter.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/BosLife_Letter.png"
+  },
+  {
+   "name": "Bot.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Bot.png"
+  },
+  {
+   "name": "Bypass.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Bypass.png"
+  },
+  {
+   "name": "CA.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/CA.png"
+  },
+  {
+   "name": "Canada.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Canada.png"
+  },
+  {
+   "name": "CCCAT.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/CCCAT.png"
+  },
+  {
+   "name": "CCCAT_C.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/CCCAT_C.png"
+  },
+  {
+   "name": "Cellular.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Cellular.png"
+  },
+  {
+   "name": "CEN.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/CEN.png"
+  },
+  {
+   "name": "China.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/China.png"
+  },
+  {
+   "name": "China_Map.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/China_Map.png"
+  },
+  {
+   "name": "China_Telecom.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/China_Telecom.png"
+  },
+  {
+   "name": "China_Unicom.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/China_Unicom.png"
+  },
+  {
+   "name": "CHT.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/CHT.png"
+  },
+  {
+   "name": "Cloudflare.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Cloudflare.png"
+  },
+  {
+   "name": "CMI.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/CMI.png"
+  },
+  {
+   "name": "CN.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/CN.png"
+  },
+  {
+   "name": "CN2.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/CN2.png"
+  },
+  {
+   "name": "CN2_GIA.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/CN2_GIA.png"
+  },
+  {
+   "name": "CN2_GT.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/CN2_GT.png"
+  },
+  {
+   "name": "CONAIR.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/CONAIR.png"
+  },
+  {
+   "name": "CrossWall.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/CrossWall.png"
+  },
+  {
+   "name": "CTM.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/CTM.png"
+  },
+  {
+   "name": "Cydia.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Cydia.png"
+  },
+  {
+   "name": "Daily.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Daily.png"
+  },
+  {
+   "name": "DAZN.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/DAZN.png"
+  },
+  {
+   "name": "DE.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/DE.png"
+  },
+  {
+   "name": "deezer.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/deezer.png"
+  },
+  {
+   "name": "deezer_Letter.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/deezer_Letter.png"
+  },
+  {
+   "name": "Dinosaur.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Dinosaur.png"
+  },
+  {
+   "name": "Direct.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Direct.png"
+  },
+  {
+   "name": "discovery+.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/discovery%2B.png"
+  },
+  {
+   "name": "Disney+.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Disney%2B.png"
+  },
+  {
+   "name": "Dler.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Dler.png"
+  },
+  {
+   "name": "DMIT.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/DMIT.png"
+  },
+  {
+   "name": "Domestic.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Domestic.png"
+  },
+  {
+   "name": "DomesticMedia.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/DomesticMedia.png"
+  },
+  {
+   "name": "Download.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Download.png"
+  },
+  {
+   "name": "Drill.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Drill.png"
+  },
+  {
+   "name": "Emby.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Emby.png"
+  },
+  {
+   "name": "encoreTVB.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/encoreTVB.png"
+  },
+  {
+   "name": "ESPN+.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/ESPN%2B.png"
+  },
+  {
+   "name": "EU.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/EU.png"
+  },
+  {
+   "name": "European_Union.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/European_Union.png"
+  },
+  {
+   "name": "Facebook.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Facebook.png"
+  },
+  {
+   "name": "FI.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/FI.png"
+  },
+  {
+   "name": "Filter.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Filter.png"
+  },
+  {
+   "name": "Final.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Final.png"
+  },
+  {
+   "name": "Find_My.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Find_My.png"
+  },
+  {
+   "name": "Flamingo.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Flamingo.png"
+  },
+  {
+   "name": "ForeignMedia.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/ForeignMedia.png"
+  },
+  {
+   "name": "FOX.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/FOX.png"
+  },
+  {
+   "name": "friDay.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/friDay.png"
+  },
+  {
+   "name": "fuboTV.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/fuboTV.png"
+  },
+  {
+   "name": "G-Core_Labs.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/G-Core_Labs.png"
+  },
+  {
+   "name": "Game.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Game.png"
+  },
+  {
+   "name": "GCP.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/GCP.png"
+  },
+  {
+   "name": "Germany.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Germany.png"
+  },
+  {
+   "name": "GIA.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/GIA.png"
+  },
+  {
+   "name": "GLaDOS.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/GLaDOS.png"
+  },
+  {
+   "name": "Global.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Global.png"
+  },
+  {
+   "name": "GlobalMedia.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/GlobalMedia.png"
+  },
+  {
+   "name": "Google.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Google.png"
+  },
+  {
+   "name": "Google_Drive.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Google_Drive.png"
+  },
+  {
+   "name": "Google_Opinion_Rewards.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Google_Opinion_Rewards.png"
+  },
+  {
+   "name": "Google_Search.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Google_Search.png"
+  },
+  {
+   "name": "GT.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/GT.png"
+  },
+  {
+   "name": "GuGuEX.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/GuGuEX.png"
+  },
+  {
+   "name": "GuGuEX_Letter.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/GuGuEX_Letter.png"
+  },
+  {
+   "name": "HBO.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/HBO.png"
+  },
+  {
+   "name": "HBO_Max.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/HBO_Max.png"
+  },
+  {
+   "name": "Heart.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Heart.png"
+  },
+  {
+   "name": "Heureka.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Heureka.png"
+  },
+  {
+   "name": "HGC.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/HGC.png"
+  },
+  {
+   "name": "Hijacking.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Hijacking.png"
+  },
+  {
+   "name": "HiNet.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/HiNet.png"
+  },
+  {
+   "name": "hitun.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/hitun.png"
+  },
+  {
+   "name": "HK.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/HK.png"
+  },
+  {
+   "name": "HKBN.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/HKBN.png"
+  },
+  {
+   "name": "HKMTMedia.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/HKMTMedia.png"
+  },
+  {
+   "name": "HKT.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/HKT.png"
+  },
+  {
+   "name": "Hong_Kong.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Hong_Kong.png"
+  },
+  {
+   "name": "Hulu.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Hulu.png"
+  },
+  {
+   "name": "iCloud.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/iCloud.png"
+  },
+  {
+   "name": "IEPL.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/IEPL.png"
+  },
+  {
+   "name": "IIJ.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/IIJ.png"
+  },
+  {
+   "name": "IN.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/IN.png"
+  },
+  {
+   "name": "Ingress.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Ingress.png"
+  },
+  {
+   "name": "Instagram.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Instagram.png"
+  },
+  {
+   "name": "IPLC.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/IPLC.png"
+  },
+  {
+   "name": "iQIYI&bilibili.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/iQIYI%26bilibili.png"
+  },
+  {
+   "name": "iQIYI.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/iQIYI.png"
+  },
+  {
+   "name": "ITV_Hub.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/ITV_Hub.png"
+  },
+  {
+   "name": "Japan.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Japan.png"
+  },
+  {
+   "name": "JIYOU.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/JIYOU.png"
+  },
+  {
+   "name": "JOOX.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/JOOX.png"
+  },
+  {
+   "name": "JOOX_Letter.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/JOOX_Letter.png"
+  },
+  {
+   "name": "JP.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/JP.png"
+  },
+  {
+   "name": "KKBOX.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/KKBOX.png"
+  },
+  {
+   "name": "KKTV.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/KKTV.png"
+  },
+  {
+   "name": "Korea.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Korea.png"
+  },
+  {
+   "name": "KR.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/KR.png"
+  },
+  {
+   "name": "KT.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/KT.png"
+  },
+  {
+   "name": "Lab.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Lab.png"
+  },
+  {
+   "name": "League_of_Legends.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/League_of_Legends.png"
+  },
+  {
+   "name": "LineTV.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/LineTV.png"
+  },
+  {
+   "name": "LineTV_Letter.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/LineTV_Letter.png"
+  },
+  {
+   "name": "LiTV.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/LiTV.png"
+  },
+  {
+   "name": "Lock.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Lock.png"
+  },
+  {
+   "name": "LOL.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/LOL.png"
+  },
+  {
+   "name": "Loop.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Loop.png"
+  },
+  {
+   "name": "Macao.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Macao.png"
+  },
+  {
+   "name": "Magic.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Magic.png"
+  },
+  {
+   "name": "Mail.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Mail.png"
+  },
+  {
+   "name": "Malaysia.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Malaysia.png"
+  },
+  {
+   "name": "MAYING.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/MAYING.png"
+  },
+  {
+   "name": "Media.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Media.png"
+  },
+  {
+   "name": "Microsoft.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Microsoft.png"
+  },
+  {
+   "name": "MO.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/MO.png"
+  },
+  {
+   "name": "Mouse.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Mouse.png"
+  },
+  {
+   "name": "Music.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Music.png"
+  },
+  {
+   "name": "Music_Enhance.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Music_Enhance.png"
+  },
+  {
+   "name": "MY.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/MY.png"
+  },
+  {
+   "name": "My5.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/My5.png"
+  },
+  {
+   "name": "myTV_SUPER.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/myTV_SUPER.png"
+  },
+  {
+   "name": "N3RO.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/N3RO.png"
+  },
+  {
+   "name": "NBC.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/NBC.png"
+  },
+  {
+   "name": "Netease_Music.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Netease_Music.png"
+  },
+  {
+   "name": "Netease_Music_Unlock.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Netease_Music_Unlock.png"
+  },
+  {
+   "name": "Netflix.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Netflix.png"
+  },
+  {
+   "name": "Netflix_Letter.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Netflix_Letter.png"
+  },
+  {
+   "name": "Nexitally.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Nexitally.png"
+  },
+  {
+   "name": "niconico.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/niconico.png"
+  },
+  {
+   "name": "niconico_Letter.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/niconico_Letter.png"
+  },
+  {
+   "name": "Notion.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Notion.png"
+  },
+  {
+   "name": "NTT.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/NTT.png"
+  },
+  {
+   "name": "Null_Nation.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Null_Nation.png"
+  },
+  {
+   "name": "NyanCat.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/NyanCat.png"
+  },
+  {
+   "name": "OneDrive.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/OneDrive.png"
+  },
+  {
+   "name": "Oracle.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Oracle.png"
+  },
+  {
+   "name": "Ox.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Ox.png"
+  },
+  {
+   "name": "Pandora.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Pandora.png"
+  },
+  {
+   "name": "PayPal.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/PayPal.png"
+  },
+  {
+   "name": "PBS.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/PBS.png"
+  },
+  {
+   "name": "PCCW.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/PCCW.png"
+  },
+  {
+   "name": "Peacock.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Peacock.png"
+  },
+  {
+   "name": "Peacock_Letter.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Peacock_Letter.png"
+  },
+  {
+   "name": "Peacock_P.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Peacock_P.png"
+  },
+  {
+   "name": "PH.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/PH.png"
+  },
+  {
+   "name": "Philippines.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Philippines.png"
+  },
+  {
+   "name": "Pig.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Pig.png"
+  },
+  {
+   "name": "Pornhub.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Pornhub.png"
+  },
+  {
+   "name": "PostBox.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/PostBox.png"
+  },
+  {
+   "name": "PostBox_Alt.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/PostBox_Alt.png"
+  },
+  {
+   "name": "Prime_Video.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Prime_Video.png"
+  },
+  {
+   "name": "Proxy.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Proxy.png"
+  },
+  {
+   "name": "Puzzle.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Puzzle.png"
+  },
+  {
+   "name": "QQ.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/QQ.png"
+  },
+  {
+   "name": "Quantumult_X.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Quantumult_X.png"
+  },
+  {
+   "name": "Qure.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Qure.png"
+  },
+  {
+   "name": "Reject.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Reject.png"
+  },
+  {
+   "name": "rix.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/rix.png"
+  },
+  {
+   "name": "rixcloud.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/rixcloud.png"
+  },
+  {
+   "name": "Rocket.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Rocket.png"
+  },
+  {
+   "name": "Round_Robin.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Round_Robin.png"
+  },
+  {
+   "name": "Round_Robin_Alt.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Round_Robin_Alt.png"
+  },
+  {
+   "name": "RU.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/RU.png"
+  },
+  {
+   "name": "Russia.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Russia.png"
+  },
+  {
+   "name": "Server.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Server.png"
+  },
+  {
+   "name": "SG.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/SG.png"
+  },
+  {
+   "name": "Singapore.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Singapore.png"
+  },
+  {
+   "name": "Siri.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Siri.png"
+  },
+  {
+   "name": "SK.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/SK.png"
+  },
+  {
+   "name": "Sling_TV.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Sling_TV.png"
+  },
+  {
+   "name": "SoftBank.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/SoftBank.png"
+  },
+  {
+   "name": "SoftBank_Letter.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/SoftBank_Letter.png"
+  },
+  {
+   "name": "Spark.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Spark.png"
+  },
+  {
+   "name": "Speedtest.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Speedtest.png"
+  },
+  {
+   "name": "Spotify.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Spotify.png"
+  },
+  {
+   "name": "SS.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/SS.png"
+  },
+  {
+   "name": "SSID.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/SSID.png"
+  },
+  {
+   "name": "SSID_Alt.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/SSID_Alt.png"
+  },
+  {
+   "name": "SSR.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/SSR.png"
+  },
+  {
+   "name": "ssrcloud.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/ssrcloud.png"
+  },
+  {
+   "name": "SSR_Letter.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/SSR_Letter.png"
+  },
+  {
+   "name": "SS_Letter.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/SS_Letter.png"
+  },
+  {
+   "name": "Stack.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Stack.png"
+  },
+  {
+   "name": "Star.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Star.png"
+  },
+  {
+   "name": "Static.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Static.png"
+  },
+  {
+   "name": "Static_Alt.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Static_Alt.png"
+  },
+  {
+   "name": "Streaming.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Streaming.png"
+  },
+  {
+   "name": "StreamingCN.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/StreamingCN.png"
+  },
+  {
+   "name": "StreamingSE.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/StreamingSE.png"
+  },
+  {
+   "name": "Taiwan.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Taiwan.png"
+  },
+  {
+   "name": "Taobao.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Taobao.png"
+  },
+  {
+   "name": "Telegram.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Telegram.png"
+  },
+  {
+   "name": "Telegram_X.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Telegram_X.png"
+  },
+  {
+   "name": "Tencent_Cloud.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Tencent_Cloud.png"
+  },
+  {
+   "name": "TestFlight.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/TestFlight.png"
+  },
+  {
+   "name": "TH.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/TH.png"
+  },
+  {
+   "name": "Thailand.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Thailand.png"
+  },
+  {
+   "name": "TIDAL.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/TIDAL.png"
+  },
+  {
+   "name": "TikTok.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/TikTok.png"
+  },
+  {
+   "name": "TR.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/TR.png"
+  },
+  {
+   "name": "Trojan.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Trojan.png"
+  },
+  {
+   "name": "Trojan_Letter.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Trojan_Letter.png"
+  },
+  {
+   "name": "Turkey.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Turkey.png"
+  },
+  {
+   "name": "TVB.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/TVB.png"
+  },
+  {
+   "name": "TW.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/TW.png"
+  },
+  {
+   "name": "Twitch.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Twitch.png"
+  },
+  {
+   "name": "Twitter.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Twitter.png"
+  },
+  {
+   "name": "UK.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/UK.png"
+  },
+  {
+   "name": "ULB.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/ULB.png"
+  },
+  {
+   "name": "ULB_Alt.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/ULB_Alt.png"
+  },
+  {
+   "name": "UN.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/UN.png"
+  },
+  {
+   "name": "United_Kingdom.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/United_Kingdom.png"
+  },
+  {
+   "name": "United_Nations.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/United_Nations.png"
+  },
+  {
+   "name": "United_States.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/United_States.png"
+  },
+  {
+   "name": "United_States_Map.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/United_States_Map.png"
+  },
+  {
+   "name": "Unlock.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Unlock.png"
+  },
+  {
+   "name": "US.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/US.png"
+  },
+  {
+   "name": "Vimeo.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Vimeo.png"
+  },
+  {
+   "name": "VIP.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/VIP.png"
+  },
+  {
+   "name": "VirMach.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/VirMach.png"
+  },
+  {
+   "name": "VirMach_Letter.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/VirMach_Letter.png"
+  },
+  {
+   "name": "ViuTV.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/ViuTV.png"
+  },
+  {
+   "name": "VMess.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/VMess.png"
+  },
+  {
+   "name": "VMess_Letter.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/VMess_Letter.png"
+  },
+  {
+   "name": "w8ves.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/w8ves.png"
+  },
+  {
+   "name": "w8ves_Letter.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/w8ves_Letter.png"
+  },
+  {
+   "name": "Want_Want.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Want_Want.png"
+  },
+  {
+   "name": "Want_Want_Letter.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Want_Want_Letter.png"
+  },
+  {
+   "name": "WeChat.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/WeChat.png"
+  },
+  {
+   "name": "WeTV.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/WeTV.png"
+  },
+  {
+   "name": "WeTV_Letter.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/WeTV_Letter.png"
+  },
+  {
+   "name": "WiFi.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/WiFi.png"
+  },
+  {
+   "name": "Windows.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Windows.png"
+  },
+  {
+   "name": "WTT.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/WTT.png"
+  },
+  {
+   "name": "x0.1.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/x0.1.png"
+  },
+  {
+   "name": "x0.2.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/x0.2.png"
+  },
+  {
+   "name": "x0.3.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/x0.3.png"
+  },
+  {
+   "name": "x0.4.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/x0.4.png"
+  },
+  {
+   "name": "x0.5.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/x0.5.png"
+  },
+  {
+   "name": "x0.7.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/x0.7.png"
+  },
+  {
+   "name": "x0.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/x0.png"
+  },
+  {
+   "name": "x1.0.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/x1.0.png"
+  },
+  {
+   "name": "x1.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/x1.png"
+  },
+  {
+   "name": "x2.0.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/x2.0.png"
+  },
+  {
+   "name": "x2.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/x2.png"
+  },
+  {
+   "name": "x3.0.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/x3.0.png"
+  },
+  {
+   "name": "x3.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/x3.png"
+  },
+  {
+   "name": "x4.0.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/x4.0.png"
+  },
+  {
+   "name": "x5.0.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/x5.0.png"
+  },
+  {
+   "name": "Yahoo.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Yahoo.png"
+  },
+  {
+   "name": "Yahoo_Letter.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/Yahoo_Letter.png"
+  },
+  {
+   "name": "YouTube.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/YouTube.png"
+  },
+  {
+   "name": "YouTube_Letter.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/YouTube_Letter.png"
+  },
+  {
+   "name": "YouTube_Music.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/YouTube_Music.png"
+  },
+  {
+   "name": "YoYu.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/YoYu.png"
+  },
+  {
+   "name": "YoYu_Letter.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/YoYu_Letter.png"
+  },
+  {
+   "name": "YTOO.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/YTOO.png"
+  },
+  {
+   "name": "YTOO_Letter.png",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/qure-light/YTOO_Letter.png"
+  }
+ ]
+}

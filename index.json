@@ -1,0 +1,185 @@
+{
+ "name": "Lanxu Icons",
+ "site": "https://lanxu-space.pages.dev",
+ "updated": "2026-12-01T07:02:58.459Z",
+ "totalSets": 16,
+ "totalIcons": 3212,
+ "sets": [
+  {
+   "id": "ginibond-character",
+   "name": "动漫人物",
+   "author": "ginibond",
+   "repositoryUrl": "https://github.com/ginibond/ginibond",
+   "iconCount": 112,
+   "subscribe": {
+    "jsdelivr": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/ginibond-character.json",
+    "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/ginibond-character.json"
+   }
+  },
+  {
+   "id": "ginibond-ragebaby",
+   "name": "RageBaby",
+   "author": "ginibond",
+   "repositoryUrl": "https://github.com/ginibond/ginibond",
+   "iconCount": 92,
+   "subscribe": {
+    "jsdelivr": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/ginibond-ragebaby.json",
+    "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/ginibond-ragebaby.json"
+   }
+  },
+  {
+   "id": "ginibond-cute-cartoon",
+   "name": "可爱动漫",
+   "author": "ginibond",
+   "repositoryUrl": "https://github.com/ginibond/ginibond",
+   "iconCount": 41,
+   "subscribe": {
+    "jsdelivr": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/ginibond-cute-cartoon.json",
+    "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/ginibond-cute-cartoon.json"
+   }
+  },
+  {
+   "id": "ginibond-qq-classic",
+   "name": "QQ经典",
+   "author": "ginibond",
+   "repositoryUrl": "https://github.com/ginibond/ginibond",
+   "iconCount": 35,
+   "subscribe": {
+    "jsdelivr": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/ginibond-qq-classic.json",
+    "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/ginibond-qq-classic.json"
+   }
+  },
+  {
+   "id": "ginibond-contact",
+   "name": "百变猪猪侠",
+   "author": "ginibond",
+   "repositoryUrl": "https://github.com/ginibond/ginibond",
+   "iconCount": 119,
+   "subscribe": {
+    "jsdelivr": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/ginibond-contact.json",
+    "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/ginibond-contact.json"
+   }
+  },
+  {
+   "id": "ginibond-forward",
+   "name": "Forward",
+   "author": "ginibond",
+   "repositoryUrl": "https://github.com/ginibond/ginibond",
+   "iconCount": 565,
+   "subscribe": {
+    "jsdelivr": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/ginibond-forward.json",
+    "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/ginibond-forward.json"
+   }
+  },
+  {
+   "id": "ginibond-collection",
+   "name": "合集",
+   "author": "ginibond",
+   "repositoryUrl": "https://github.com/ginibond/ginibond",
+   "iconCount": 843,
+   "subscribe": {
+    "jsdelivr": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/ginibond-collection.json",
+    "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/ginibond-collection.json"
+   }
+  },
+  {
+   "id": "qure-color",
+   "name": "Qure 彩色",
+   "author": "Koolson/Qure",
+   "repositoryUrl": "https://github.com/Koolson/Qure",
+   "iconCount": 310,
+   "subscribe": {
+    "jsdelivr": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/qure-color.json",
+    "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/qure-color.json"
+   }
+  },
+  {
+   "id": "qure-light",
+   "name": "Qure 浅色",
+   "author": "Koolson/Qure",
+   "repositoryUrl": "https://github.com/Koolson/Qure",
+   "iconCount": 319,
+   "subscribe": {
+    "jsdelivr": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/qure-light.json",
+    "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/qure-light.json"
+   }
+  },
+  {
+   "id": "qure-mini",
+   "name": "Qure Mini",
+   "author": "Koolson/Qure",
+   "repositoryUrl": "https://github.com/Koolson/Qure",
+   "iconCount": 347,
+   "subscribe": {
+    "jsdelivr": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/qure-mini.json",
+    "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/qure-mini.json"
+   }
+  },
+  {
+   "id": "orz3-mini-color",
+   "name": "Orz-3 彩色 A",
+   "author": "Orz-3/mini",
+   "repositoryUrl": "https://github.com/Orz-3/mini",
+   "iconCount": 60,
+   "subscribe": {
+    "jsdelivr": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/orz3-mini-color.json",
+    "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/orz3-mini-color.json"
+   }
+  },
+  {
+   "id": "orz3-mini-plus",
+   "name": "Orz-3 彩色 B",
+   "author": "Orz-3/mini",
+   "repositoryUrl": "https://github.com/Orz-3/mini",
+   "iconCount": 10,
+   "subscribe": {
+    "jsdelivr": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/orz3-mini-plus.json",
+    "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/orz3-mini-plus.json"
+   }
+  },
+  {
+   "id": "orz3-mini",
+   "name": "Orz-3 彩色 C",
+   "author": "Orz-3/mini",
+   "repositoryUrl": "https://github.com/Orz-3/mini",
+   "iconCount": 86,
+   "subscribe": {
+    "jsdelivr": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/orz3-mini.json",
+    "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/orz3-mini.json"
+   }
+  },
+  {
+   "id": "orz3-face",
+   "name": "Orz-3 表情",
+   "author": "Orz-3/face",
+   "repositoryUrl": "https://github.com/Orz-3/face",
+   "iconCount": 24,
+   "subscribe": {
+    "jsdelivr": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/orz3-face.json",
+    "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/orz3-face.json"
+   }
+  },
+  {
+   "id": "tugepaopao-cute",
+   "name": "tugepaopao 可爱",
+   "author": "tugepaopao/Image-Storage",
+   "repositoryUrl": "https://github.com/tugepaopao/Image-Storage",
+   "iconCount": 125,
+   "subscribe": {
+    "jsdelivr": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/tugepaopao-cute.json",
+    "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/tugepaopao-cute.json"
+   }
+  },
+  {
+   "id": "themagic",
+   "name": "TheMagic",
+   "author": "Twoandz9/TheMagic-Icons",
+   "repositoryUrl": "https://github.com/Twoandz9/TheMagic-Icons",
+   "iconCount": 124,
+   "subscribe": {
+    "jsdelivr": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/themagic.json",
+    "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/themagic.json"
+   }
+  }
+ ]
+}

@@ -1,0 +1,373 @@
+{
+ "name": "RageBaby",
+ "icons": [
+  {
+   "name": "001",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/001.png"
+  },
+  {
+   "name": "0010",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0010.png"
+  },
+  {
+   "name": "0011",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0011.png"
+  },
+  {
+   "name": "0012",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0012.png"
+  },
+  {
+   "name": "0013",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0013.png"
+  },
+  {
+   "name": "0014",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0014.png"
+  },
+  {
+   "name": "0015",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0015.png"
+  },
+  {
+   "name": "0016",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0016.png"
+  },
+  {
+   "name": "0017",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0017.png"
+  },
+  {
+   "name": "0018",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0018.png"
+  },
+  {
+   "name": "0019",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0019.png"
+  },
+  {
+   "name": "002",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/002.png"
+  },
+  {
+   "name": "0020",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0020.png"
+  },
+  {
+   "name": "0021",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0021.png"
+  },
+  {
+   "name": "0022",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0022.png"
+  },
+  {
+   "name": "0023",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0023.png"
+  },
+  {
+   "name": "0024",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0024.png"
+  },
+  {
+   "name": "0025",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0025.png"
+  },
+  {
+   "name": "0026",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0026.png"
+  },
+  {
+   "name": "0027",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0027.png"
+  },
+  {
+   "name": "0028",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0028.png"
+  },
+  {
+   "name": "0029",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0029.png"
+  },
+  {
+   "name": "003",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/003.png"
+  },
+  {
+   "name": "0030",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0030.png"
+  },
+  {
+   "name": "0031",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0031.png"
+  },
+  {
+   "name": "0032",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0032.png"
+  },
+  {
+   "name": "0033",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0033.png"
+  },
+  {
+   "name": "0034",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0034.png"
+  },
+  {
+   "name": "0035",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0035.png"
+  },
+  {
+   "name": "0036",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0036.png"
+  },
+  {
+   "name": "0037",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0037.png"
+  },
+  {
+   "name": "0038",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0038.png"
+  },
+  {
+   "name": "0039",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0039.png"
+  },
+  {
+   "name": "004",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/004.png"
+  },
+  {
+   "name": "0040",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0040.png"
+  },
+  {
+   "name": "0041",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0041.png"
+  },
+  {
+   "name": "0042",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0042.png"
+  },
+  {
+   "name": "0043",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0043.png"
+  },
+  {
+   "name": "0044",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0044.png"
+  },
+  {
+   "name": "0045",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0045.png"
+  },
+  {
+   "name": "0046",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0046.png"
+  },
+  {
+   "name": "0047",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0047.png"
+  },
+  {
+   "name": "0048",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0048.png"
+  },
+  {
+   "name": "0049",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0049.png"
+  },
+  {
+   "name": "005",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/005.png"
+  },
+  {
+   "name": "0050",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0050.png"
+  },
+  {
+   "name": "0051",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0051.png"
+  },
+  {
+   "name": "0052",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0052.png"
+  },
+  {
+   "name": "0053",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0053.png"
+  },
+  {
+   "name": "0054",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0054.png"
+  },
+  {
+   "name": "0055",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0055.png"
+  },
+  {
+   "name": "0056",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0056.png"
+  },
+  {
+   "name": "0057",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0057.png"
+  },
+  {
+   "name": "0058",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0058.png"
+  },
+  {
+   "name": "0059",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0059.png"
+  },
+  {
+   "name": "006",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/006.png"
+  },
+  {
+   "name": "0060",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0060.png"
+  },
+  {
+   "name": "0061",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0061.png"
+  },
+  {
+   "name": "0062",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0062.png"
+  },
+  {
+   "name": "0063",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0063.png"
+  },
+  {
+   "name": "0064",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0064.png"
+  },
+  {
+   "name": "0065",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0065.png"
+  },
+  {
+   "name": "0066",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0066.png"
+  },
+  {
+   "name": "0067",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0067.png"
+  },
+  {
+   "name": "0068",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0068.png"
+  },
+  {
+   "name": "0069",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0069.png"
+  },
+  {
+   "name": "007",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/007.png"
+  },
+  {
+   "name": "0070",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0070.png"
+  },
+  {
+   "name": "0071",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0071.png"
+  },
+  {
+   "name": "0072",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0072.png"
+  },
+  {
+   "name": "0073",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0073.png"
+  },
+  {
+   "name": "0074",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0074.png"
+  },
+  {
+   "name": "0075",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0075.png"
+  },
+  {
+   "name": "0076",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0076.png"
+  },
+  {
+   "name": "0077",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0077.png"
+  },
+  {
+   "name": "0078",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0078.png"
+  },
+  {
+   "name": "0079",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0079.png"
+  },
+  {
+   "name": "008",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/008.png"
+  },
+  {
+   "name": "0080",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0080.png"
+  },
+  {
+   "name": "0081",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0081.png"
+  },
+  {
+   "name": "0082",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0082.png"
+  },
+  {
+   "name": "0083",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0083.png"
+  },
+  {
+   "name": "0084",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0084.png"
+  },
+  {
+   "name": "0085",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0085.png"
+  },
+  {
+   "name": "0086",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0086.png"
+  },
+  {
+   "name": "0087",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0087.png"
+  },
+  {
+   "name": "0088",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0088.png"
+  },
+  {
+   "name": "0089",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0089.png"
+  },
+  {
+   "name": "009",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/009.png"
+  },
+  {
+   "name": "0090",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0090.png"
+  },
+  {
+   "name": "0091",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/0091.png"
+  },
+  {
+   "name": "RageBaby",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/ginibond-ragebaby/RageBaby.png"
+  }
+ ]
+}

@@ -1,5 +1,8 @@
-// Lanxu Icons 镜像构建脚本（零依赖，Node 18+）
-import { readFile, writeFile, mkdir, rm } from 'node:fs/promises';
+// Lanxu Icons 镜像构建脚本 v2（零依赖，Node 18+）
+// v2 变更：单个图标下载失败改为跳过并计数（上游 JSON 里存在失效图片链接时整套不再陪葬）；
+//         单套失败率超过 10% 仍整套保留旧版，防止把源站故障误判为死链；
+//         启动时清理 icons/.tmp-* 残留，失败时也清理本套临时目录。
+import { readFile, writeFile, mkdir, readdir, rm } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
 const ROOT = process.cwd();
@@ -44,42 +47,57 @@ function fileNameFor(url, used) {
 const sets = JSON.parse(await readFile(path.join(ROOT, 'config/sets.json'), 'utf8'));
 await mkdir(path.join(ROOT, 'sets'), { recursive: true });
 await mkdir(path.join(ROOT, 'icons'), { recursive: true });
+for (const entry of await readdir(path.join(ROOT, 'icons'))) {
+  if (entry.startsWith('.tmp-')) await rm(path.join(ROOT, 'icons', entry), { recursive: true, force: true });
+}
 const results = [];
 for (const set of sets) {
   const label = `${set.id} (${set.name})`;
+  const tmpDir = path.join(ROOT, 'icons', `.tmp-${set.id}`);
   try {
     const raw = await fetchBuf(set.source);
     const upstream = JSON.parse(raw.toString('utf8'));
     const icons = Array.isArray(upstream.icons) ? upstream.icons : [];
     if (!icons.length) throw new Error('上游 icons 为空');
     const dir = path.join(ROOT, 'icons', set.id);
-    const tmpDir = path.join(ROOT, 'icons', `.tmp-${set.id}`);
     await rm(tmpDir, { recursive: true, force: true });
     await mkdir(tmpDir, { recursive: true });
     const used = new Set();
     const files = icons.map(ic => fileNameFor(String(ic.url), used));
+    const failedIdx = new Set();
+    const failures = [];
     await pool(icons, CONCURRENCY, async (ic, i) => {
-      const buf = await fetchBuf(String(ic.url), 60000);
-      await writeFile(path.join(tmpDir, files[i]), buf);
+      try {
+        const buf = await fetchBuf(String(ic.url), 60000);
+        await writeFile(path.join(tmpDir, files[i]), buf);
+      } catch (e) {
+        failedIdx.add(i);
+        failures.push({ name: String(ic.name ?? ''), url: String(ic.url), error: String(e && e.message || e) });
+      }
     });
+    const failLimit = Math.max(3, Math.floor(icons.length * 0.1));
+    if (failures.length > failLimit) throw new Error(`图标下载失败 ${failures.length}/${icons.length}，超过整套保留阈值 ${failLimit}`);
+    for (const f of failures) console.log(`DROP ${label}: ${f.url} (${f.error})`);
     await rm(dir, { recursive: true, force: true });
     const { rename } = await import('node:fs/promises');
     await rename(tmpDir, dir);
-    const outIcons = icons.map((ic, i) => ({ name: String(ic.name ?? ''), url: `${CDN}/icons/${set.id}/${encodeURIComponent(files[i])}` }));
+    const outIcons = [];
+    icons.forEach((ic, i) => { if (!failedIdx.has(i)) outIcons.push({ name: String(ic.name ?? ''), url: `${CDN}/icons/${set.id}/${encodeURIComponent(files[i])}` }); });
     const out = { name: set.name, icons: outIcons };
     await writeFile(path.join(ROOT, 'sets', `${set.id}.json`), JSON.stringify(out, null, 1) + '\n');
-    results.push({ ...set, ok: true, count: outIcons.length });
-    console.log(`OK   ${label}: ${outIcons.length} icons`);
+    results.push({ ...set, ok: true, count: outIcons.length, dropped: failures.length });
+    console.log(`OK   ${label}: ${outIcons.length} icons${failures.length ? `（跳过失效 ${failures.length} 个）` : ''}`);
   } catch (e) {
+    await rm(tmpDir, { recursive: true, force: true });
     const hasPrev = existsSync(path.join(ROOT, 'sets', `${set.id}.json`));
     let prevCount = 0;
     if (hasPrev) { try { prevCount = JSON.parse(await readFile(path.join(ROOT, 'sets', `${set.id}.json`), 'utf8')).icons.length; } catch {} }
-    results.push({ ...set, ok: false, carriedOver: hasPrev, count: prevCount, error: String(e && e.message || e) });
+    results.push({ ...set, ok: false, carriedOver: hasPrev, count: prevCount, dropped: 0, error: String(e && e.message || e) });
     console.log(`FAIL ${label}: ${e && e.message || e}`);
   }
 }
 const okSets = results.filter(r => r.ok || r.carriedOver);
-const index = { name: 'Lanxu Icons', site: 'https://lanxu-space.pages.dev', updated: new Date().toISOString(), totalSets: okSets.length, totalIcons: okSets.reduce((a, r) => a + r.count, 0), sets: okSets.map(r => ({ id: r.id, name: r.name, author: r.author, repositoryUrl: r.repositoryUrl, iconCount: r.count, subscribe: { jsdelivr: `${CDN}/sets/${r.id}.json`, raw: `https://raw.githubusercontent.com/${REPO}/main/sets/${r.id}.json` } })) };
+const index = { name: 'Lanxu Icons', site: 'https://lanxu-space.pages.dev', updated: new Date().toISOString(), totalSets: okSets.length, totalIcons: okSets.reduce((a, r) => a + r.count, 0), totalDropped: okSets.reduce((a, r) => a + (r.dropped || 0), 0), sets: okSets.map(r => ({ id: r.id, name: r.name, author: r.author, repositoryUrl: r.repositoryUrl, iconCount: r.count, ...(r.dropped ? { dropped: r.dropped } : {}), subscribe: { jsdelivr: `${CDN}/sets/${r.id}.json`, raw: `https://raw.githubusercontent.com/${REPO}/main/sets/${r.id}.json` } })) };
 await writeFile(path.join(ROOT, 'index.json'), JSON.stringify(index, null, 1) + '\n');
 const readmePath = path.join(ROOT, 'README.md');
 if (existsSync(readmePath)) {
@@ -90,5 +108,5 @@ if (existsSync(readmePath)) {
   if (replaced !== md) await writeFile(readmePath, replaced);
 }
 const failed = results.filter(r => !r.ok);
-console.log(`完成：${results.filter(r => r.ok).length} 套成功，${failed.filter(r => r.carriedOver).length} 套沿用旧版，${failed.filter(r => !r.carriedOver).length} 套缺席；共 ${index.totalIcons} 个图标。`);
+console.log(`完成：${results.filter(r => r.ok).length} 套成功，${failed.filter(r => r.carriedOver).length} 套沿用旧版，${failed.filter(r => !r.carriedOver).length} 套缺席；共 ${index.totalIcons} 个图标，跳过失效 ${index.totalDropped} 个。`);
 if (failed.length) { console.log('失败明细：'); for (const f of failed) console.log(`- ${f.id}: ${f.error}`); }

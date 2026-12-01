@@ -1,0 +1,1517 @@
+{
+ "name": "Semporia 手绘",
+ "icons": [
+  {
+   "name": "Auto_Speed",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Auto_Speed.png"
+  },
+  {
+   "name": "Available",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Available.png"
+  },
+  {
+   "name": "Airport",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Airport.png"
+  },
+  {
+   "name": "BiliBili",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/BiliBili.png"
+  },
+  {
+   "name": "Clubhouse",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Clubhouse.png"
+  },
+  {
+   "name": "Final",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Final.png"
+  },
+  {
+   "name": "KittyLink",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/KittyLink.png"
+  },
+  {
+   "name": "Map",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Map.png"
+  },
+  {
+   "name": "Microsoft",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Microsoft.png"
+  },
+  {
+   "name": "NetEase_Music",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/NetEase_Music.png"
+  },
+  {
+   "name": "Netflix",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Netflix.png"
+  },
+  {
+   "name": "Reject.orig",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Reject.orig.png"
+  },
+  {
+   "name": "Reject",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Reject.png"
+  },
+  {
+   "name": "RoundRobin",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/RoundRobin.png"
+  },
+  {
+   "name": "SSID",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/SSID.png"
+  },
+  {
+   "name": "Select",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Select.png"
+  },
+  {
+   "name": "Speedtest",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Speedtest.png"
+  },
+  {
+   "name": "Streaming",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Streaming.png"
+  },
+  {
+   "name": "StreamingSE",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/StreamingSE.png"
+  },
+  {
+   "name": "Steam",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Steam.png"
+  },
+  {
+   "name": "Tencent",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Tencent.png"
+  },
+  {
+   "name": "TencentVideo",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/TencentVideo.png"
+  },
+  {
+   "name": "TAG",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/TAG.png"
+  },
+  {
+   "name": "Video",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Video.png"
+  },
+  {
+   "name": "WeChat",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/WeChat.png"
+  },
+  {
+   "name": "YTOO",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/YTOO.png"
+  },
+  {
+   "name": "Air_Bnb",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Air_Bnb.png"
+  },
+  {
+   "name": "Amazon",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Amazon.png"
+  },
+  {
+   "name": "Apple",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Apple.png"
+  },
+  {
+   "name": "Badoo",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Badoo.png"
+  },
+  {
+   "name": "Bebo",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Bebo.png"
+  },
+  {
+   "name": "Behance",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Behance.png"
+  },
+  {
+   "name": "Buzznet",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Buzznet.png"
+  },
+  {
+   "name": "Classmates",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Classmates.png"
+  },
+  {
+   "name": "Daily_Motion",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Daily_Motion.png"
+  },
+  {
+   "name": "Delicious",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Delicious.png"
+  },
+  {
+   "name": "Diaspora",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Diaspora.png"
+  },
+  {
+   "name": "Dots",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Dots.png"
+  },
+  {
+   "name": "Dribbble",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Dribbble.png"
+  },
+  {
+   "name": "Ello",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Ello.png"
+  },
+  {
+   "name": "Etsy",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Etsy.png"
+  },
+  {
+   "name": "Facebook",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Facebook.png"
+  },
+  {
+   "name": "FilmAffinity",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/FilmAffinity.png"
+  },
+  {
+   "name": "Flickr",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Flickr.png"
+  },
+  {
+   "name": "Foursquare",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Foursquare.png"
+  },
+  {
+   "name": "GitHub",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/GitHub.png"
+  },
+  {
+   "name": "Google_Plus",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Google_Plus.png"
+  },
+  {
+   "name": "Hi5",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Hi5.png"
+  },
+  {
+   "name": "Howcast",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Howcast.png"
+  },
+  {
+   "name": "Instagram",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Instagram.png"
+  },
+  {
+   "name": "Kickstarter",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Kickstarter.png"
+  },
+  {
+   "name": "Lastfm",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Lastfm.png"
+  },
+  {
+   "name": "Line",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Line.png"
+  },
+  {
+   "name": "Linkedin",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Linkedin.png"
+  },
+  {
+   "name": "LiveJournal",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/LiveJournal.png"
+  },
+  {
+   "name": "Medium",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Medium.png"
+  },
+  {
+   "name": "Meetup",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Meetup.png"
+  },
+  {
+   "name": "Myspace",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Myspace.png"
+  },
+  {
+   "name": "NextDoor",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/NextDoor.png"
+  },
+  {
+   "name": "Path",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Path.png"
+  },
+  {
+   "name": "Paypal",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Paypal.png"
+  },
+  {
+   "name": "Periscope",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Periscope.png"
+  },
+  {
+   "name": "Pinterest",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Pinterest.png"
+  },
+  {
+   "name": "Quora",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Quora.png"
+  },
+  {
+   "name": "Reddit",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Reddit.png"
+  },
+  {
+   "name": "RenRen",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/RenRen.png"
+  },
+  {
+   "name": "ReverbNation",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/ReverbNation.png"
+  },
+  {
+   "name": "Sina_Weibo",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Sina_Weibo.png"
+  },
+  {
+   "name": "Skype",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Skype.png"
+  },
+  {
+   "name": "Skyrock",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Skyrock.png"
+  },
+  {
+   "name": "Snapchat",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Snapchat.png"
+  },
+  {
+   "name": "Snapfish",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Snapfish.png"
+  },
+  {
+   "name": "SoundCloud",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/SoundCloud.png"
+  },
+  {
+   "name": "Spotify",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Spotify.png"
+  },
+  {
+   "name": "StumbleUpon",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/StumbleUpon.png"
+  },
+  {
+   "name": "Tagged",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Tagged.png"
+  },
+  {
+   "name": "Taringa",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Taringa.png"
+  },
+  {
+   "name": "Telegram",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Telegram.png"
+  },
+  {
+   "name": "TikTok",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/TikTok.png"
+  },
+  {
+   "name": "Tinder",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Tinder.png"
+  },
+  {
+   "name": "Tout",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Tout.png"
+  },
+  {
+   "name": "TripAdvisor",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/TripAdvisor.png"
+  },
+  {
+   "name": "Tumblr",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Tumblr.png"
+  },
+  {
+   "name": "Twitter",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Twitter.png"
+  },
+  {
+   "name": "Uber",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Uber.png"
+  },
+  {
+   "name": "VK",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/VK.png"
+  },
+  {
+   "name": "Viadeo",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Viadeo.png"
+  },
+  {
+   "name": "Vimeo",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Vimeo.png"
+  },
+  {
+   "name": "We_Heart_It",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/We_Heart_It.png"
+  },
+  {
+   "name": "XING",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/XING.png"
+  },
+  {
+   "name": "Yelp",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Yelp.png"
+  },
+  {
+   "name": "YouTube",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/YouTube.png"
+  },
+  {
+   "name": "deviantART",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/deviantART.png"
+  },
+  {
+   "name": "Account",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Account.png"
+  },
+  {
+   "name": "Admin",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Admin.png"
+  },
+  {
+   "name": "Adwords",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Adwords.png"
+  },
+  {
+   "name": "Browser",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Browser.png"
+  },
+  {
+   "name": "Browser",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Business.png"
+  },
+  {
+   "name": "Calendar",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Calendar.png"
+  },
+  {
+   "name": "Docs",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Docs.png"
+  },
+  {
+   "name": "Drive",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Drive.png"
+  },
+  {
+   "name": "Forms",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Forms.png"
+  },
+  {
+   "name": "Gmail",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Gmail.png"
+  },
+  {
+   "name": "Google",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Google.png"
+  },
+  {
+   "name": "Google_Maps",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Google_Maps.png"
+  },
+  {
+   "name": "Google_Plus",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Google_Plus-2.png"
+  },
+  {
+   "name": "Hangouts",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Hangouts.png"
+  },
+  {
+   "name": "News",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/News.png"
+  },
+  {
+   "name": "Photos",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Photos.png"
+  },
+  {
+   "name": "PlayStore",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/PlayStore.png"
+  },
+  {
+   "name": "Sheets",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Sheets.png"
+  },
+  {
+   "name": "Slides",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Slides.png"
+  },
+  {
+   "name": "Translate",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Translate.png"
+  },
+  {
+   "name": "Vault",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Vault.png"
+  },
+  {
+   "name": "Voice",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Voice.png"
+  },
+  {
+   "name": "YouTube",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/YouTube-2.png"
+  },
+  {
+   "name": "Abkhazia",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Abkhazia.png"
+  },
+  {
+   "name": "Afghanistan",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Afghanistan.png"
+  },
+  {
+   "name": "Aland_Islands",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Aland_Islands.png"
+  },
+  {
+   "name": "Albania",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Albania.png"
+  },
+  {
+   "name": "Algeria",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Algeria.png"
+  },
+  {
+   "name": "American_Samoa",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/American_Samoa.png"
+  },
+  {
+   "name": "Andorra",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Andorra.png"
+  },
+  {
+   "name": "Angola",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Angola.png"
+  },
+  {
+   "name": "Anguilla",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Anguilla.png"
+  },
+  {
+   "name": "Antigua_And_Barbuda",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Antigua_And_Barbuda.png"
+  },
+  {
+   "name": "Argentina",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Argentina.png"
+  },
+  {
+   "name": "Armenia",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Armenia.png"
+  },
+  {
+   "name": "Aruba",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Aruba.png"
+  },
+  {
+   "name": "Australia",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Australia.png"
+  },
+  {
+   "name": "Austria",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Austria.png"
+  },
+  {
+   "name": "Azerbaijan",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Azerbaijan.png"
+  },
+  {
+   "name": "Azores_Islands",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Azores_Islands.png"
+  },
+  {
+   "name": "Bahamas",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Bahamas.png"
+  },
+  {
+   "name": "Bahrain",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Bahrain.png"
+  },
+  {
+   "name": "Balearic_Islands",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Balearic_Islands.png"
+  },
+  {
+   "name": "Bangladesh",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Bangladesh.png"
+  },
+  {
+   "name": "Barbados",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Barbados.png"
+  },
+  {
+   "name": "Basque_Country",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Basque_Country.png"
+  },
+  {
+   "name": "Belarus",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Belarus.png"
+  },
+  {
+   "name": "Belgium",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Belgium.png"
+  },
+  {
+   "name": "Belize",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Belize.png"
+  },
+  {
+   "name": "BeninBenin",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Benin.png"
+  },
+  {
+   "name": "Bermuda",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Bermuda.png"
+  },
+  {
+   "name": "Bhutan",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Bhutan.png"
+  },
+  {
+   "name": "Bolivia",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Bolivia.png"
+  },
+  {
+   "name": "Bonaire",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Bonaire.png"
+  },
+  {
+   "name": "Bosnia_And_Herzegovina",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Bosnia_And_Herzegovina.png"
+  },
+  {
+   "name": "Botswana",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Botswana.png"
+  },
+  {
+   "name": "Brazil",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Brazil.png"
+  },
+  {
+   "name": "British_Columbia",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/British_Columbia.png"
+  },
+  {
+   "name": "British_Indian_Ocean_Territory",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/British_Indian_Ocean_Territory.png"
+  },
+  {
+   "name": "British_Virgin_Islands",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/British_Virgin_Islands.png"
+  },
+  {
+   "name": "Brunei",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Brunei.png"
+  },
+  {
+   "name": "Bulgaria",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Bulgaria.png"
+  },
+  {
+   "name": "Burkina_Faso",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Burkina_Faso.png"
+  },
+  {
+   "name": "Burundi",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Burundi.png"
+  },
+  {
+   "name": "Cambodia",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Cambodia.png"
+  },
+  {
+   "name": "Cameroon",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Cameroon.png"
+  },
+  {
+   "name": "Canada",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Canada.png"
+  },
+  {
+   "name": "Canary_Islands",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Canary_Islands.png"
+  },
+  {
+   "name": "Cape_Verde",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Cape_Verde.png"
+  },
+  {
+   "name": "Cayman_Islands",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Cayman_Islands.png"
+  },
+  {
+   "name": "Central_African_Republic",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Central_African_Republic.png"
+  },
+  {
+   "name": "Ceuta",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Ceuta.png"
+  },
+  {
+   "name": "Chad",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Chad.png"
+  },
+  {
+   "name": "Chile",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Chile.png"
+  },
+  {
+   "name": "China",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/China.png"
+  },
+  {
+   "name": "Christmas_Island",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Christmas_Island.png"
+  },
+  {
+   "name": "Cocos_Island",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Cocos_Island.png"
+  },
+  {
+   "name": "Colombia",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Colombia.png"
+  },
+  {
+   "name": "Comoros",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Comoros.png"
+  },
+  {
+   "name": "Cook_Islands",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Cook_Islands.png"
+  },
+  {
+   "name": "Corsica",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Corsica.png"
+  },
+  {
+   "name": "Costa_Rica",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Costa_Rica.png"
+  },
+  {
+   "name": "Croatia",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Croatia.png"
+  },
+  {
+   "name": "Cuba",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Cuba.png"
+  },
+  {
+   "name": "Curacao",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Curacao.png"
+  },
+  {
+   "name": "Cyprus",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Cyprus.png"
+  },
+  {
+   "name": "Czech_Republic",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Czech_Republic.png"
+  },
+  {
+   "name": "Democratic_Republic_Of_Congo",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Democratic_Republic_Of_Congo.png"
+  },
+  {
+   "name": "Denmark",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Denmark.png"
+  },
+  {
+   "name": "Djibouti",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Djibouti.png"
+  },
+  {
+   "name": "Dominica",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Dominica.png"
+  },
+  {
+   "name": "Dominican_Republic",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Dominican_Republic.png"
+  },
+  {
+   "name": "East_Timor",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/East_Timor.png"
+  },
+  {
+   "name": "Ecuador",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Ecuador.png"
+  },
+  {
+   "name": "Egypt",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Egypt.png"
+  },
+  {
+   "name": "El_Salvador",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/El_Salvador.png"
+  },
+  {
+   "name": "England",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/England.png"
+  },
+  {
+   "name": "Equatorial_Guinea",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Equatorial_Guinea.png"
+  },
+  {
+   "name": "Eritrea",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Eritrea.png"
+  },
+  {
+   "name": "Estonia",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Estonia.png"
+  },
+  {
+   "name": "Ethiopia",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Ethiopia.png"
+  },
+  {
+   "name": "European_Union",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/European_Union.png"
+  },
+  {
+   "name": "Falkland_Islands",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Falkland_Islands.png"
+  },
+  {
+   "name": "Faroe_Islands",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Faroe_Islands.png"
+  },
+  {
+   "name": "Fiji",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Fiji.png"
+  },
+  {
+   "name": "Finland",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Finland.png"
+  },
+  {
+   "name": "France",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/France.png"
+  },
+  {
+   "name": "French_Polynesia",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/French_Polynesia.png"
+  },
+  {
+   "name": "Gabon",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Gabon.png"
+  },
+  {
+   "name": "Galapagos_Islands",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Galapagos_Islands.png"
+  },
+  {
+   "name": "Gambia",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Gambia.png"
+  },
+  {
+   "name": "Georgia",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Georgia.png"
+  },
+  {
+   "name": "Germany",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Germany.png"
+  },
+  {
+   "name": "Ghana",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Ghana.png"
+  },
+  {
+   "name": "Gibraltar",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Gibraltar.png"
+  },
+  {
+   "name": "Greece",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Greece.png"
+  },
+  {
+   "name": "Greenland",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Greenland.png"
+  },
+  {
+   "name": "Grenada",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Grenada.png"
+  },
+  {
+   "name": "Guam",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Guam.png"
+  },
+  {
+   "name": "Guatemala",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Guatemala.png"
+  },
+  {
+   "name": "Guinea",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Guinea.png"
+  },
+  {
+   "name": "Guinea_Bissau",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Guinea_Bissau.png"
+  },
+  {
+   "name": "Guyana",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Guyana.png"
+  },
+  {
+   "name": "Haiti",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Haiti.png"
+  },
+  {
+   "name": "Hawaii",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Hawaii.png"
+  },
+  {
+   "name": "Honduras",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Honduras.png"
+  },
+  {
+   "name": "Hong_Kong",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Hong_Kong.png"
+  },
+  {
+   "name": "Hungary",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Hungary.png"
+  },
+  {
+   "name": "Iceland",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Iceland.png"
+  },
+  {
+   "name": "India",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/India.png"
+  },
+  {
+   "name": "Indonesia",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Indonesia.png"
+  },
+  {
+   "name": "Iran",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Iran.png"
+  },
+  {
+   "name": "Iraq",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Iraq.png"
+  },
+  {
+   "name": "Ireland",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Ireland.png"
+  },
+  {
+   "name": "Isle_Of_Man",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Isle_Of_Man.png"
+  },
+  {
+   "name": "Israel",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Israel.png"
+  },
+  {
+   "name": "Italy",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Italy.png"
+  },
+  {
+   "name": "Ivory_Coast",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Ivory_Coast.png"
+  },
+  {
+   "name": "Jamaica",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Jamaica.png"
+  },
+  {
+   "name": "Japan",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Japan.png"
+  },
+  {
+   "name": "Jersey",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Jersey.png"
+  },
+  {
+   "name": "Jordan",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Jordan.png"
+  },
+  {
+   "name": "Kazakhstan",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Kazakhstan.png"
+  },
+  {
+   "name": "Kenya",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Kenya.png"
+  },
+  {
+   "name": "Kiribati",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Kiribati.png"
+  },
+  {
+   "name": "Kosovo",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Kosovo.png"
+  },
+  {
+   "name": "Kuwait",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Kuwait.png"
+  },
+  {
+   "name": "Kyrgyzstan",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Kyrgyzstan.png"
+  },
+  {
+   "name": "Laos",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Laos.png"
+  },
+  {
+   "name": "Latvia",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Latvia.png"
+  },
+  {
+   "name": "Lebanon",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Lebanon.png"
+  },
+  {
+   "name": "Lesotho",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Lesotho.png"
+  },
+  {
+   "name": "Liberia",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Liberia.png"
+  },
+  {
+   "name": "Libya",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Libya.png"
+  },
+  {
+   "name": "Liechtenstein",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Liechtenstein.png"
+  },
+  {
+   "name": "Lithuania",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Lithuania.png"
+  },
+  {
+   "name": "Luxembourg",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Luxembourg.png"
+  },
+  {
+   "name": "Macao",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Macao.png"
+  },
+  {
+   "name": "Madagascar",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Madagascar.png"
+  },
+  {
+   "name": "Madeira",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Madeira.png"
+  },
+  {
+   "name": "Malasya",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Malasya.png"
+  },
+  {
+   "name": "Malawi",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Malawi.png"
+  },
+  {
+   "name": "Maldives",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Maldives.png"
+  },
+  {
+   "name": "Mali",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Mali.png"
+  },
+  {
+   "name": "Malta",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Malta.png"
+  },
+  {
+   "name": "Marshall_Island",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Marshall_Island.png"
+  },
+  {
+   "name": "Martinique",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Martinique.png"
+  },
+  {
+   "name": "Mauritania",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Mauritania.png"
+  },
+  {
+   "name": "Mauritius",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Mauritius.png"
+  },
+  {
+   "name": "Melilla",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Melilla.png"
+  },
+  {
+   "name": "Mexico",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Mexico.png"
+  },
+  {
+   "name": "Micronesia",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Micronesia.png"
+  },
+  {
+   "name": "Moldova",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Moldova.png"
+  },
+  {
+   "name": "Monaco",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Monaco.png"
+  },
+  {
+   "name": "Mongolia",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Mongolia.png"
+  },
+  {
+   "name": "Montenegro",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Montenegro.png"
+  },
+  {
+   "name": "Montserrat",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Montserrat.png"
+  },
+  {
+   "name": "Morocco",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Morocco.png"
+  },
+  {
+   "name": "Mozambique",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Mozambique.png"
+  },
+  {
+   "name": "Myanmar",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Myanmar.png"
+  },
+  {
+   "name": "Nagorno_Karabakh_Republic",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Nagorno_Karabakh_Republic.png"
+  },
+  {
+   "name": "Namibia",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Namibia.png"
+  },
+  {
+   "name": "Nauru",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Nauru.png"
+  },
+  {
+   "name": "Nepal",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Nepal.png"
+  },
+  {
+   "name": "Netherlands",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Netherlands.png"
+  },
+  {
+   "name": "New_Zealand",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/New_Zealand.png"
+  },
+  {
+   "name": "Nicaragua",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Nicaragua.png"
+  },
+  {
+   "name": "Niger",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Niger.png"
+  },
+  {
+   "name": "Nigeria",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Nigeria.png"
+  },
+  {
+   "name": "Niue",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Niue.png"
+  },
+  {
+   "name": "Norfolk_Island",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Norfolk_Island.png"
+  },
+  {
+   "name": "North_Korea",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/North_Korea.png"
+  },
+  {
+   "name": "Northern_Cyprus",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Northern_Cyprus.png"
+  },
+  {
+   "name": "Northern_Marianas_Islands",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Northern_Marianas_Islands.png"
+  },
+  {
+   "name": "Norway",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Norway.png"
+  },
+  {
+   "name": "Oman",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Oman.png"
+  },
+  {
+   "name": "Ossetia",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Ossetia.png"
+  },
+  {
+   "name": "Otan",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Otan.png"
+  },
+  {
+   "name": "Pakistan",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Pakistan.png"
+  },
+  {
+   "name": "Palau",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Palau.png"
+  },
+  {
+   "name": "Palestine",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Palestine.png"
+  },
+  {
+   "name": "Panama",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Panama.png"
+  },
+  {
+   "name": "Papua_New_Guinea",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Papua_New_Guinea.png"
+  },
+  {
+   "name": "Paraguay",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Paraguay.png"
+  },
+  {
+   "name": "Peru",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Peru.png"
+  },
+  {
+   "name": "Philippines",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Philippines.png"
+  },
+  {
+   "name": "Pitcairn_Islands",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Pitcairn_Islands.png"
+  },
+  {
+   "name": "Portugal",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Portugal.png"
+  },
+  {
+   "name": "Puerto_Rico",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Puerto_Rico.png"
+  },
+  {
+   "name": "Qatar",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Qatar.png"
+  },
+  {
+   "name": "Rapa_Nui",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Rapa_Nui.png"
+  },
+  {
+   "name": "Republic_Of_Macedonia",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Republic_Of_Macedonia.png"
+  },
+  {
+   "name": "Republic_Of_Poland",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Republic_Of_Poland.png"
+  },
+  {
+   "name": "Republic_Of_The_Congo",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Republic_Of_The_Congo.png"
+  },
+  {
+   "name": "Romania",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Romania.png"
+  },
+  {
+   "name": "Russia",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Russia.png"
+  },
+  {
+   "name": "Rwanda",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Rwanda.png"
+  },
+  {
+   "name": "Saba_Island",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Saba_Island.png"
+  },
+  {
+   "name": "Sahrawi_Arab_Democratic_Republic",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Sahrawi_Arab_Democratic_Republic.png"
+  },
+  {
+   "name": "Saint_Kitts_And_Nevis",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Saint_Kitts_And_Nevis.png"
+  },
+  {
+   "name": "Samoa",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Samoa.png"
+  },
+  {
+   "name": "San_Marino",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/San_Marino.png"
+  },
+  {
+   "name": "Sao_Tome_And_Prince",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Sao_Tome_And_Prince.png"
+  },
+  {
+   "name": "Sardinia",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Sardinia.png"
+  },
+  {
+   "name": "Saudi_Arabia",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Saudi_Arabia.png"
+  },
+  {
+   "name": "Scotland",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Scotland.png"
+  },
+  {
+   "name": "Senegal",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Senegal.png"
+  },
+  {
+   "name": "Serbia",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Serbia.png"
+  },
+  {
+   "name": "Seychelles",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Seychelles.png"
+  },
+  {
+   "name": "Sicily",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Sicily.png"
+  },
+  {
+   "name": "Sierra_Leone",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Sierra_Leone.png"
+  },
+  {
+   "name": "Singapore",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Singapore.png"
+  },
+  {
+   "name": "Sint_Eustatius",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Sint_Eustatius.png"
+  },
+  {
+   "name": "Sint_Maarten",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Sint_Maarten.png"
+  },
+  {
+   "name": "Slovakia",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Slovakia.png"
+  },
+  {
+   "name": "Slovenia",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Slovenia.png"
+  },
+  {
+   "name": "Solomon_Islands",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Solomon_Islands.png"
+  },
+  {
+   "name": "Somalia",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Somalia.png"
+  },
+  {
+   "name": "Somaliland",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Somaliland.png"
+  },
+  {
+   "name": "South_Africa",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/South_Africa.png"
+  },
+  {
+   "name": "South_Korea",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/South_Korea.png"
+  },
+  {
+   "name": "South_Sudan",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/South_Sudan.png"
+  },
+  {
+   "name": "Spain",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Spain.png"
+  },
+  {
+   "name": "Sri_Lanka",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Sri_Lanka.png"
+  },
+  {
+   "name": "St_Barts",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/St_Barts.png"
+  },
+  {
+   "name": "St_Lucia",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/St_Lucia.png"
+  },
+  {
+   "name": "St_Vincent_And_The_Grenadines",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/St_Vincent_And_The_Grenadines.png"
+  },
+  {
+   "name": "Sudan",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Sudan.png"
+  },
+  {
+   "name": "Suriname",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Suriname.png"
+  },
+  {
+   "name": "Swaziland",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Swaziland.png"
+  },
+  {
+   "name": "Sweden",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Sweden.png"
+  },
+  {
+   "name": "Switzerland",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Switzerland.png"
+  },
+  {
+   "name": "Syria",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Syria.png"
+  },
+  {
+   "name": "Taiwan",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Taiwan.png"
+  },
+  {
+   "name": "Tajikistan",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Tajikistan.png"
+  },
+  {
+   "name": "Tanzania",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Tanzania.png"
+  },
+  {
+   "name": "Thailand",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Thailand.png"
+  },
+  {
+   "name": "Tibet",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Tibet.png"
+  },
+  {
+   "name": "Togo",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Togo.png"
+  },
+  {
+   "name": "Tokelau",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Tokelau.png"
+  },
+  {
+   "name": "Tonga",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Tonga.png"
+  },
+  {
+   "name": "Transnistria",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Transnistria.png"
+  },
+  {
+   "name": "Trinidad_And_Tobago",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Trinidad_And_Tobago.png"
+  },
+  {
+   "name": "Tunisia",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Tunisia.png"
+  },
+  {
+   "name": "Turkey",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Turkey.png"
+  },
+  {
+   "name": "Turkmenistan",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Turkmenistan.png"
+  },
+  {
+   "name": "Turks_And_Caicos",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Turks_And_Caicos.png"
+  },
+  {
+   "name": "Tuvalu",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Tuvalu.png"
+  },
+  {
+   "name": "Uganda",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Uganda.png"
+  },
+  {
+   "name": "Ukraine",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Ukraine.png"
+  },
+  {
+   "name": "United_Arab_Emirates",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/United_Arab_Emirates.png"
+  },
+  {
+   "name": "United_Kingdom",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/United_Kingdom.png"
+  },
+  {
+   "name": "United_Nations",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/United_Nations.png"
+  },
+  {
+   "name": "United_States",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/United_States.png"
+  },
+  {
+   "name": "Uruguay",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Uruguay.png"
+  },
+  {
+   "name": "Uzbekistn",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Uzbekistn.png"
+  },
+  {
+   "name": "Vanuatu",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Vanuatu.png"
+  },
+  {
+   "name": "Vatican_City",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Vatican_City.png"
+  },
+  {
+   "name": "Venezuela",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Venezuela.png"
+  },
+  {
+   "name": "Vietnam",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Vietnam.png"
+  },
+  {
+   "name": "Virgin_Islands",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Virgin_Islands.png"
+  },
+  {
+   "name": "Wales",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Wales.png"
+  },
+  {
+   "name": "Yemen",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Yemen.png"
+  },
+  {
+   "name": "Zambia",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Zambia.png"
+  },
+  {
+   "name": "Zimbabwe",
+   "url": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/icons/semporia/Zimbabwe.png"
+  }
+ ]
+}

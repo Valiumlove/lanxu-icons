@@ -1,9 +1,10 @@
 {
  "name": "Lanxu Icons",
  "site": "https://lanxu-space.pages.dev",
- "updated": "2026-12-01T07:02:58.459Z",
- "totalSets": 16,
- "totalIcons": 3212,
+ "updated": "2026-12-01T07:13:32.688Z",
+ "totalSets": 20,
+ "totalIcons": 4267,
+ "totalDropped": 6,
  "sets": [
   {
    "id": "ginibond-character",
@@ -36,6 +37,18 @@
    "subscribe": {
     "jsdelivr": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/ginibond-cute-cartoon.json",
     "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/ginibond-cute-cartoon.json"
+   }
+  },
+  {
+   "id": "ginibond-airport",
+   "name": "机场图标",
+   "author": "ginibond",
+   "repositoryUrl": "https://github.com/ginibond/ginibond",
+   "iconCount": 71,
+   "dropped": 1,
+   "subscribe": {
+    "jsdelivr": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/ginibond-airport.json",
+    "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/ginibond-airport.json"
    }
   },
   {
@@ -80,6 +93,18 @@
    "subscribe": {
     "jsdelivr": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/ginibond-collection.json",
     "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/ginibond-collection.json"
+   }
+  },
+  {
+   "id": "ginibond-emby",
+   "name": "Emby",
+   "author": "ginibond",
+   "repositoryUrl": "https://github.com/ginibond/ginibond",
+   "iconCount": 492,
+   "dropped": 1,
+   "subscribe": {
+    "jsdelivr": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/ginibond-emby.json",
+    "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/ginibond-emby.json"
    }
   },
   {
@@ -168,6 +193,30 @@
    "subscribe": {
     "jsdelivr": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/tugepaopao-cute.json",
     "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/tugepaopao-cute.json"
+   }
+  },
+  {
+   "id": "whatsinstash",
+   "name": "WHATSINStash",
+   "author": "shindgewongxj/WHATSINStash",
+   "repositoryUrl": "https://github.com/shindgewongxj/WHATSINStash",
+   "iconCount": 114,
+   "dropped": 3,
+   "subscribe": {
+    "jsdelivr": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/whatsinstash.json",
+    "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/whatsinstash.json"
+   }
+  },
+  {
+   "id": "semporia",
+   "name": "Semporia 手绘",
+   "author": "Semporia/Hand-Painted-icon",
+   "repositoryUrl": "https://github.com/Semporia/Hand-Painted-icon",
+   "iconCount": 378,
+   "dropped": 1,
+   "subscribe": {
+    "jsdelivr": "https://cdn.jsdelivr.net/gh/Valiumlove/lanxu-icons@main/sets/semporia.json",
+    "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/semporia.json"
    }
   },
   {

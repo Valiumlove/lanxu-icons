@@ -36,7 +36,7 @@
 | Semporia 手绘 | Semporia/Hand-Painted-icon | 378 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/semporia.json) |
 | TheMagic | Twoandz9/TheMagic-Icons | 124 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/themagic.json) |
 
-共 20 套、4267 个图标 · 更新于 2026-12-02
+共 20 套、4267 个图标 · 更新于 2026-12-04
 <!-- SETS:END -->
 
 ## 同步与完整性

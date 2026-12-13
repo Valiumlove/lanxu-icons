@@ -1,7 +1,7 @@
 {
  "name": "Lanxu Icons",
  "site": "https://lanxu-space.pages.dev",
- "updated": "2026-12-13T12:39:46.937Z",
+ "updated": "2026-12-13T13:45:12.403Z",
  "totalSets": 23,
  "totalIcons": 7733,
  "sets": [
@@ -103,7 +103,7 @@
   },
   {
    "id": "orz3-mini-color",
-   "name": "Orz-3 彩色 A",
+   "name": "彩色图标 A",
    "iconCount": 60,
    "subscribe": {
     "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/orz3-mini-color.json"
@@ -111,7 +111,7 @@
   },
   {
    "id": "orz3-mini-plus",
-   "name": "Orz-3 彩色 B",
+   "name": "彩色图标 B",
    "iconCount": 10,
    "subscribe": {
     "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/orz3-mini-plus.json"
@@ -119,7 +119,7 @@
   },
   {
    "id": "orz3-mini",
-   "name": "Orz-3 彩色 C",
+   "name": "彩色图标 C",
    "iconCount": 86,
    "subscribe": {
     "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/orz3-mini.json"
@@ -127,7 +127,7 @@
   },
   {
    "id": "orz3-face",
-   "name": "Orz-3 表情",
+   "name": "表情图标",
    "iconCount": 24,
    "subscribe": {
     "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/orz3-face.json"
@@ -135,7 +135,7 @@
   },
   {
    "id": "tugepaopao-cute",
-   "name": "tugepaopao 可爱",
+   "name": "可爱图标",
    "iconCount": 125,
    "subscribe": {
     "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/tugepaopao-cute.json"
@@ -151,7 +151,7 @@
   },
   {
    "id": "semporia",
-   "name": "Semporia 手绘",
+   "name": "手绘图标",
    "iconCount": 378,
    "subscribe": {
     "raw": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/semporia.json"

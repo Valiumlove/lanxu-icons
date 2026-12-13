@@ -37,7 +37,7 @@
 | TheMagic | Valiumlove | 124 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/themagic.json) |
 | 离歌图标 | Valiumlove | 748 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/lige47.json) |
 | 乱七八糟图标 | Valiumlove | 2291 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/fmz200.json) |
-| Lanxu 应用图标 | Valiumlove | 389 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/kelee.json) |
+| 应用图标 | Valiumlove | 389 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/kelee.json) |
 
 共 23 套、7733 个图标 · 更新于 2026-12-13
 <!-- SETS:END -->

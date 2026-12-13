@@ -36,7 +36,7 @@
 | Semporia 手绘 | Semporia/Hand-Painted-icon | 378 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/semporia.json) |
 | TheMagic | Twoandz9/TheMagic-Icons | 124 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/themagic.json) |
 | Lanxu lige 图标 | lige47 | 748 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/lige47.json) |
-| Lanxu fmz 图标库 | fmz200/wool_scripts | 2291 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/fmz200.json) |
+| 乱七八糟图标 | fmz200/wool_scripts | 2291 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/fmz200.json) |
 | Lanxu 应用图标 | luestr/IconResource | 389 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/kelee.json) |
 
 共 23 套、7733 个图标 · 更新于 2026-12-13

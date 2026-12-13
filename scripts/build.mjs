@@ -1,8 +1,6 @@
-// Lanxu Icons 构建脚本 v4（冻结版，零依赖，Node 18+）
-// 2026-12-13 起图标集冻结：不再抓取任何上游，全部以仓库内已保存的
-// sets/<id>.json 与 icons/<id>/ 为准，仅重建 index.json 与 README 表格。
-// config/sets.json 中尚无本地文件的条目（如 lodepuly-flags）会被跳过，
-// 补种本地文件后重新运行即可纳入。
+// Lanxu Icons 构建脚本（零依赖，Node 18+）
+// 以仓库内保存的 sets/<id>.json 与 icons/<id>/ 为准，
+// 重建 index.json 与 README 表格。config 中尚无本地文件的条目会被跳过。
 import { readFile, writeFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
@@ -29,4 +27,4 @@ if (existsSync(readmePath)) {
   const replaced = md.replace(/<!-- SETS:START -->[\s\S]*?<!-- SETS:END -->/, `<!-- SETS:START -->\n${table}\n<!-- SETS:END -->`);
   if (replaced !== md) await writeFile(readmePath, replaced);
 }
-console.log(`完成（冻结模式，未抓取上游）：共 ${index.totalSets} 套、${index.totalIcons} 个图标。`);
+console.log(`完成：共 ${index.totalSets} 套、${index.totalIcons} 个图标。`);

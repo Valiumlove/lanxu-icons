@@ -2,6 +2,106 @@
  "name": "Qure 彩色",
  "icons": [
   {
+   "name": "Quantumult_X.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Quantumult_X.png"
+  },
+  {
+   "name": "Qure.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Qure.png"
+  },
+  {
+   "name": "Direct.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Direct.png"
+  },
+  {
+   "name": "Proxy.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Proxy.png"
+  },
+  {
+   "name": "Reject.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Reject.png"
+  },
+  {
+   "name": "Static.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Static.png"
+  },
+  {
+   "name": "Available.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Available.png"
+  },
+  {
+   "name": "Round_Robin.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Round_Robin.png"
+  },
+  {
+   "name": "SSID.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/SSID.png"
+  },
+  {
+   "name": "ULB.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/ULB.png"
+  },
+  {
+   "name": "Global.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Global.png"
+  },
+  {
+   "name": "Domestic.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Domestic.png"
+  },
+  {
+   "name": "DomesticMedia.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/DomesticMedia.png"
+  },
+  {
+   "name": "StreamingSE.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/StreamingSE.png"
+  },
+  {
+   "name": "HKMTMedia.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/HKMTMedia.png"
+  },
+  {
+   "name": "Auto.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Auto.png"
+  },
+  {
+   "name": "Streaming.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Streaming.png"
+  },
+  {
+   "name": "ForeignMedia.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/ForeignMedia.png"
+  },
+  {
+   "name": "Back.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Back.png"
+  },
+  {
+   "name": "StreamingCN.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/StreamingCN.png"
+  },
+  {
+   "name": "Final.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Final.png"
+  },
+  {
+   "name": "Hijacking.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Hijacking.png"
+  },
+  {
+   "name": "Advertising.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Advertising.png"
+  },
+  {
+   "name": "AdWhite.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/AdWhite.png"
+  },
+  {
+   "name": "AdBlack.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/AdBlack.png"
+  },
+  {
    "name": "Frog.png",
    "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Frog.png"
   },
@@ -64,18 +164,6 @@
   {
    "name": "AbemaTV.png",
    "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/AbemaTV.png"
-  },
-  {
-   "name": "AdBlack.png",
-   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/AdBlack.png"
-  },
-  {
-   "name": "Advertising.png",
-   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Advertising.png"
-  },
-  {
-   "name": "AdWhite.png",
-   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/AdWhite.png"
   },
   {
    "name": "AfreecaTV.png",
@@ -182,24 +270,12 @@
    "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Australia.png"
   },
   {
-   "name": "Auto.png",
-   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Auto.png"
-  },
-  {
-   "name": "Available.png",
-   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Available.png"
-  },
-  {
    "name": "Available_1.png",
    "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Available_1.png"
   },
   {
    "name": "Azure.png",
    "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Azure.png"
-  },
-  {
-   "name": "Back.png",
-   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Back.png"
   },
   {
    "name": "Bahamut.png",
@@ -378,10 +454,6 @@
    "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Dinosaur.png"
   },
   {
-   "name": "Direct.png",
-   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Direct.png"
-  },
-  {
    "name": "Discord.png",
    "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Discord.png"
   },
@@ -404,14 +476,6 @@
   {
    "name": "Disney.png",
    "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Disney.png"
-  },
-  {
-   "name": "Domestic.png",
-   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Domestic.png"
-  },
-  {
-   "name": "DomesticMedia.png",
-   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/DomesticMedia.png"
   },
   {
    "name": "Download.png",
@@ -474,10 +538,6 @@
    "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Filter.png"
   },
   {
-   "name": "Final.png",
-   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Final.png"
-  },
-  {
    "name": "Final_1.png",
    "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Final_1.png"
   },
@@ -492,10 +552,6 @@
   {
    "name": "Flamingo.png",
    "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Flamingo.png"
-  },
-  {
-   "name": "ForeignMedia.png",
-   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/ForeignMedia.png"
   },
   {
    "name": "FOX.png",
@@ -536,10 +592,6 @@
   {
    "name": "GitHub_Letter.png",
    "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/GitHub_Letter.png"
-  },
-  {
-   "name": "Global.png",
-   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Global.png"
   },
   {
    "name": "Google.png",
@@ -590,16 +642,8 @@
    "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Heart.png"
   },
   {
-   "name": "Hijacking.png",
-   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Hijacking.png"
-  },
-  {
    "name": "HK.png",
    "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/HK.png"
-  },
-  {
-   "name": "HKMTMedia.png",
-   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/HKMTMedia.png"
   },
   {
    "name": "Hong_Kong.png",
@@ -918,10 +962,6 @@
    "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Prime_Video_2.png"
   },
   {
-   "name": "Proxy.png",
-   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Proxy.png"
-  },
-  {
    "name": "Puzzle.png",
    "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Puzzle.png"
   },
@@ -930,28 +970,8 @@
    "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/QQ.png"
   },
   {
-   "name": "Quantumult_X.png",
-   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Quantumult_X.png"
-  },
-  {
-   "name": "Qure.png",
-   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Qure.png"
-  },
-  {
-   "name": "Reject.png",
-   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Reject.png"
-  },
-  {
    "name": "Rocket.png",
    "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Rocket.png"
-  },
-  {
-   "name": "Round_Robin.png",
-   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Round_Robin.png"
-  },
-  {
-   "name": "Round_Robin_1.png",
-   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Round_Robin_1.png"
   },
   {
    "name": "RU.png",
@@ -976,66 +996,6 @@
   {
    "name": "Singapore.png",
    "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Singapore.png"
-  },
-  {
-   "name": "Siri.png",
-   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Siri.png"
-  },
-  {
-   "name": "Sling_TV.png",
-   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Sling_TV.png"
-  },
-  {
-   "name": "Spark.png",
-   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Spark.png"
-  },
-  {
-   "name": "Speedtest.png",
-   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Speedtest.png"
-  },
-  {
-   "name": "Spotify.png",
-   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Spotify.png"
-  },
-  {
-   "name": "SSID.png",
-   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/SSID.png"
-  },
-  {
-   "name": "SSID_1.png",
-   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/SSID_1.png"
-  },
-  {
-   "name": "Stack.png",
-   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Stack.png"
-  },
-  {
-   "name": "Star.png",
-   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Star.png"
-  },
-  {
-   "name": "Static.png",
-   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Static.png"
-  },
-  {
-   "name": "Static_1.png",
-   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Static_1.png"
-  },
-  {
-   "name": "Steam.png",
-   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Steam.png"
-  },
-  {
-   "name": "Streaming.png",
-   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Streaming.png"
-  },
-  {
-   "name": "StreamingCN.png",
-   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/StreamingCN.png"
-  },
-  {
-   "name": "StreamingSE.png",
-   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/StreamingSE.png"
   },
   {
    "name": "TAG.png",
@@ -1134,10 +1094,6 @@
    "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/UK.png"
   },
   {
-   "name": "ULB.png",
-   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/ULB.png"
-  },
-  {
    "name": "ULB_1.png",
    "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/ULB_1.png"
   },
@@ -1170,12 +1126,16 @@
    "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/US.png"
   },
   {
-   "name": "Vimeo.png",
-   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Vimeo.png"
+   "name": "World_Map.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/World_Map.png"
   },
   {
-   "name": "VIP.png",
-   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/VIP.png"
+   "name": "WeTV_Letter.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/WeTV_Letter.png"
+  },
+  {
+   "name": "Vimeo.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Vimeo.png"
   },
   {
    "name": "Viu.png",
@@ -1184,6 +1144,46 @@
   {
    "name": "ViuTV.png",
    "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/ViuTV.png"
+  },
+  {
+   "name": "Siri.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Siri.png"
+  },
+  {
+   "name": "Sling_TV.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Sling_TV.png"
+  },
+  {
+   "name": "Spark.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Spark.png"
+  },
+  {
+   "name": "Speedtest.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Speedtest.png"
+  },
+  {
+   "name": "Spotify.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Spotify.png"
+  },
+  {
+   "name": "SSID_1.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/SSID_1.png"
+  },
+  {
+   "name": "Stack.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Stack.png"
+  },
+  {
+   "name": "Star.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Star.png"
+  },
+  {
+   "name": "Static_1.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Static_1.png"
+  },
+  {
+   "name": "Steam.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Steam.png"
   },
   {
    "name": "Want_Want.png",
@@ -1202,8 +1202,12 @@
    "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/WeTV.png"
   },
   {
-   "name": "WeTV_Letter.png",
-   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/WeTV_Letter.png"
+   "name": "Round_Robin_1.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Round_Robin_1.png"
+  },
+  {
+   "name": "VIP.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/VIP.png"
   },
   {
    "name": "WiFi.png",
@@ -1216,10 +1220,6 @@
   {
    "name": "Windows_11.png",
    "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Windows_11.png"
-  },
-  {
-   "name": "World_Map.png",
-   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/World_Map.png"
   },
   {
    "name": "Yahoo.png",
@@ -1240,6 +1240,158 @@
   {
    "name": "YouTube_Music.png",
    "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/YouTube_Music.png"
+  },
+  {
+   "name": "Rainbow.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Rainbow.png"
+  },
+  {
+   "name": "Rainbow_1.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Rainbow_1.png"
+  },
+  {
+   "name": "LA.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/LA.png"
+  },
+  {
+   "name": "LA_Map.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/LA_Map.png"
+  },
+  {
+   "name": "Star_2.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Star_2.png"
+  },
+  {
+   "name": "Linkedin.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Linkedin.png"
+  },
+  {
+   "name": "ssLinks.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/ssLinks.png"
+  },
+  {
+   "name": "Renzhe.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Renzhe.png"
+  },
+  {
+   "name": "Ninja.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Ninja.png"
+  },
+  {
+   "name": "AmyTelecom_1.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/AmyTelecom_1.png"
+  },
+  {
+   "name": "Pirate_Nation.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Pirate_Nation.png"
+  },
+  {
+   "name": "CreamData.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/CreamData.png"
+  },
+  {
+   "name": "Kakao.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Kakao.png"
+  },
+  {
+   "name": "Weibo.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Weibo.png"
+  },
+  {
+   "name": "Ryan.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Ryan.png"
+  },
+  {
+   "name": "Apeach.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Apeach.png"
+  },
+  {
+   "name": "Brown.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Brown.png"
+  },
+  {
+   "name": "iQIYI_1.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/iQIYI_1.png"
+  },
+  {
+   "name": "Ring.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Ring.png"
+  },
+  {
+   "name": "Fries.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Fries.png"
+  },
+  {
+   "name": "Naiko.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Naiko.png"
+  },
+  {
+   "name": "Gmail.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Gmail.png"
+  },
+  {
+   "name": "Nintendo.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Nintendo.png"
+  },
+  {
+   "name": "PlayStation.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/PlayStation.png"
+  },
+  {
+   "name": "PlayStation_1.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/PlayStation_1.png"
+  },
+  {
+   "name": "Xbox.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Xbox.png"
+  },
+  {
+   "name": "Epic_Games.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Epic_Games.png"
+  },
+  {
+   "name": "Argentina.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Argentina.png"
+  },
+  {
+   "name": "AR.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/AR.png"
+  },
+  {
+   "name": "Copilot.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Copilot.png"
+  },
+  {
+   "name": "AI.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/AI.png"
+  },
+  {
+   "name": "ChatGPT.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/ChatGPT.png"
+  },
+  {
+   "name": "StreamingCN.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/StreamingCN-2.png"
+  },
+  {
+   "name": "Streaming!CN.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Streaming!CN.png"
+  },
+  {
+   "name": "Ukraine.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/Ukraine.png"
+  },
+  {
+   "name": "UA.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/UA.png"
+  },
+  {
+   "name": "LinkCube.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/LinkCube.png"
+  },
+  {
+   "name": "X.png",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/qure-color/X.png"
   }
  ]
 }

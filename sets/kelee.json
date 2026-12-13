@@ -1,0 +1,1561 @@
+{
+ "name": "Lanxu 可莉图标",
+ "icons": [
+  {
+   "name": "Loon",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Loon.png"
+  },
+  {
+   "name": "1.1.1.1",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/1.1.1.1.png"
+  },
+  {
+   "name": "12306",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/12306.png"
+  },
+  {
+   "name": "Adobe Creative Cloud",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Adobe_Creative_Cloud.png"
+  },
+  {
+   "name": "Agenda",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Agenda.png"
+  },
+  {
+   "name": "AppRaven",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/AppRaven.png"
+  },
+  {
+   "name": "Audiomack",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Audiomack.png"
+  },
+  {
+   "name": "Bluesky",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Bluesky.png"
+  },
+  {
+   "name": "ChatGPT",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/ChatGPT.png"
+  },
+  {
+   "name": "Claude",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Claude.png"
+  },
+  {
+   "name": "Cubox",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Cubox.png"
+  },
+  {
+   "name": "Darkroom",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Darkroom.png"
+  },
+  {
+   "name": "Dazn",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Dazn.png"
+  },
+  {
+   "name": "Discovery+",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Discovery%2B.png"
+  },
+  {
+   "name": "Disney+",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Disney%2B.png"
+  },
+  {
+   "name": "Documents",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Documents.png"
+  },
+  {
+   "name": "Drafts",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Drafts.png"
+  },
+  {
+   "name": "Emby",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Emby.png"
+  },
+  {
+   "name": "Enpass Password Manager",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Enpass_Password_Manager.png"
+  },
+  {
+   "name": "Fileball",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Fileball.png"
+  },
+  {
+   "name": "GitHub",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/GitHub.png"
+  },
+  {
+   "name": "Google",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Google.png"
+  },
+  {
+   "name": "Grow",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Grow.png"
+  },
+  {
+   "name": "Happy:Days",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/HappyDays.png"
+  },
+  {
+   "name": "IT之家",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/IThome.png"
+  },
+  {
+   "name": "Instapaper",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Instapaper.png"
+  },
+  {
+   "name": "JavaScript转换器",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/JavaScriptConverter.png"
+  },
+  {
+   "name": "Line",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Line.png"
+  },
+  {
+   "name": "Netflix",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Netflix.png"
+  },
+  {
+   "name": "Nicegram",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Nicegram.png"
+  },
+  {
+   "name": "Nike",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Nike.png"
+  },
+  {
+   "name": "Notability",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Notability.png"
+  },
+  {
+   "name": "PDF点睛",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/PDF_Expert.png"
+  },
+  {
+   "name": "Paramount+",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Paramount%2B.png"
+  },
+  {
+   "name": "Picsart",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Picsart.png"
+  },
+  {
+   "name": "PikPak",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/PikPak.png"
+  },
+  {
+   "name": "Prime Video",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/PrimeVideo.png"
+  },
+  {
+   "name": "ProCamera",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/ProCamera.png"
+  },
+  {
+   "name": "QQ",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/QQ.png"
+  },
+  {
+   "name": "QQ音乐",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/QQMusic.png"
+  },
+  {
+   "name": "Reddit",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Reddit.png"
+  },
+  {
+   "name": "Safari",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Safari.png"
+  },
+  {
+   "name": "Scanner Pro",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Scanner_Pro.png"
+  },
+  {
+   "name": "Soul",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Soul.png"
+  },
+  {
+   "name": "Spark",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Spark.png"
+  },
+  {
+   "name": "Spotify",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Spotify.png"
+  },
+  {
+   "name": "Stay",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Stay.png"
+  },
+  {
+   "name": "Telegram",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Telegram.png"
+  },
+  {
+   "name": "TestFlight",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/TestFlight.png"
+  },
+  {
+   "name": "TikTok",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/TikTok.png"
+  },
+  {
+   "name": "TubeMax",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/TubeMax.png"
+  },
+  {
+   "name": "VVebo",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/VVebo.png"
+  },
+  {
+   "name": "Xmind",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Xmind.png"
+  },
+  {
+   "name": "YouTube",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/YouTube.png"
+  },
+  {
+   "name": "YouTube Music",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/YouTubeMusic.png"
+  },
+  {
+   "name": "一键抠图",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/OneClickCutout.png"
+  },
+  {
+   "name": "七猫小说",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/SevenCat.png"
+  },
+  {
+   "name": "中国人保",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/PICC_Insurance.png"
+  },
+  {
+   "name": "中国移动云盘",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/mobileClouds.png"
+  },
+  {
+   "name": "云闪付",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/UnionPay.png"
+  },
+  {
+   "name": "京东",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/JD.png"
+  },
+  {
+   "name": "什么值得买",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/smzdm.png"
+  },
+  {
+   "name": "优酷视频",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/YouKu_Video.png"
+  },
+  {
+   "name": "全民K歌",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/QQKSong.png"
+  },
+  {
+   "name": "半次元",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Bcy.png"
+  },
+  {
+   "name": "哔哩哔哩",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Bilibili.png"
+  },
+  {
+   "name": "唱吧",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Changba.png"
+  },
+  {
+   "name": "喜马拉雅",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Himalaya.png"
+  },
+  {
+   "name": "宝宝树孕育",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/BabyTree.png"
+  },
+  {
+   "name": "小红书",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/RedPaper.png"
+  },
+  {
+   "name": "微信",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Weixin.png"
+  },
+  {
+   "name": "微信小程序",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/WeixinMiniPrograms.png"
+  },
+  {
+   "name": "微博",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Weibo.png"
+  },
+  {
+   "name": "微博轻享版",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Weibo_intl.png"
+  },
+  {
+   "name": "必应",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Bing.png"
+  },
+  {
+   "name": "推栏",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Daily.png"
+  },
+  {
+   "name": "搜图神器",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/SearchPicture.png"
+  },
+  {
+   "name": "淘宝",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Taobao.png"
+  },
+  {
+   "name": "爱企查",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Aiinquiry.png"
+  },
+  {
+   "name": "爱奇艺",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/iQiYi_Video.png"
+  },
+  {
+   "name": "番茄小说",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/DragonRead.png"
+  },
+  {
+   "name": "百度",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Baidu.png"
+  },
+  {
+   "name": "百度网盘",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/BaiduNetDisk.png"
+  },
+  {
+   "name": "百度输入法",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Baidu_input_method.png"
+  },
+  {
+   "name": "皮皮虾",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/PiPiXia.png"
+  },
+  {
+   "name": "知乎",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Zhihu.png"
+  },
+  {
+   "name": "稿定设计",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/GaoDing.png"
+  },
+  {
+   "name": "网易云音乐",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/NeteaseCloudMusic.png"
+  },
+  {
+   "name": "网易新闻",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/NeteaseNews.png"
+  },
+  {
+   "name": "腾讯视频",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Tencent_Video.png"
+  },
+  {
+   "name": "航旅纵横",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Umetrip.png"
+  },
+  {
+   "name": "芒果TV",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Mango_TV.png"
+  },
+  {
+   "name": "菜鸟",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Cainiao.png"
+  },
+  {
+   "name": "虎扑",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/HUPU.png"
+  },
+  {
+   "name": "财新",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/CaixinMedia.png"
+  },
+  {
+   "name": "贴吧",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Tieba.png"
+  },
+  {
+   "name": "起点读书",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/QiDian.png"
+  },
+  {
+   "name": "酷安",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/CoolApk.png"
+  },
+  {
+   "name": "阿里云盘",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/AliYunDrive.png"
+  },
+  {
+   "name": "高德地图",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Amap.png"
+  },
+  {
+   "name": "纵横小说",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/ZongHeng.png"
+  },
+  {
+   "name": "朴朴超市",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/PuPuMall.png"
+  },
+  {
+   "name": "滴滴出行",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/DiDi.png"
+  },
+  {
+   "name": "启信宝",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/QiXinBao.png"
+  },
+  {
+   "name": "转转",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/ZhuanZhuan.png"
+  },
+  {
+   "name": "风鸟",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/RiskBird.png"
+  },
+  {
+   "name": "小象买菜",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/iMaiCai.png"
+  },
+  {
+   "name": "最右",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/ZuiYou.png"
+  },
+  {
+   "name": "网易邮箱大师",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/MailMaster.png"
+  },
+  {
+   "name": "小喵看书",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/MiaoRead.png"
+  },
+  {
+   "name": "360智慧生活",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/SafetyHome.png"
+  },
+  {
+   "name": "360摄像机",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/360SmartCamera.png"
+  },
+  {
+   "name": "萤石云视频",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/VideoGo.png"
+  },
+  {
+   "name": "飞客",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/FlyerTea.png"
+  },
+  {
+   "name": "收银通商户端",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/ShouYinTongMerchant.png"
+  },
+  {
+   "name": "粉笔",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/FenBi.png"
+  },
+  {
+   "name": "乐播投屏",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/TV_Assistant.png"
+  },
+  {
+   "name": "小黑盒",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/XiaoHeiHe.png"
+  },
+  {
+   "name": "雪球",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Snowball.png"
+  },
+  {
+   "name": "知识星球",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/UnnooQuan.png"
+  },
+  {
+   "name": "随手记",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/KingdeeMyMoney.png"
+  },
+  {
+   "name": "迅雷",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/XunLei.png"
+  },
+  {
+   "name": "夸克",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/QuarkBrowser.png"
+  },
+  {
+   "name": "书旗小说",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/ShuQiCenterReader.png"
+  },
+  {
+   "name": "驾考宝典",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/JiaKaoBaoDian.png"
+  },
+  {
+   "name": "驾校一点通",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/JiaXiaoDrive.png"
+  },
+  {
+   "name": "堆糖",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/DuiTang.png"
+  },
+  {
+   "name": "汽车之家",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/AutoHome.png"
+  },
+  {
+   "name": "酷狗音乐",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/KuGou.png"
+  },
+  {
+   "name": "酷我音乐",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Kuwo.png"
+  },
+  {
+   "name": "配音秀",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/DubbingShow.png"
+  },
+  {
+   "name": "京东金融",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/JDJinRong.png"
+  },
+  {
+   "name": "漫客栈",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/MKZ.png"
+  },
+  {
+   "name": "腾讯动漫",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/TencentComic.png"
+  },
+  {
+   "name": "快看漫画",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/KuaiKanComic.png"
+  },
+  {
+   "name": "哔哩哔哩漫画",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/BiliComic.png"
+  },
+  {
+   "name": "支付宝",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/AliPay.png"
+  },
+  {
+   "name": "磁力宅播放器",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/XFuse.png"
+  },
+  {
+   "name": "中国移动",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/ChinaMobile.png"
+  },
+  {
+   "name": "中国电信",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/ChinaTetlcom.png"
+  },
+  {
+   "name": "中国联通",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/ChinaUnicom.png"
+  },
+  {
+   "name": "爱思助手",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/i4Assistant.png"
+  },
+  {
+   "name": "Uki",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Uki.png"
+  },
+  {
+   "name": "斗鱼",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Douyu.png"
+  },
+  {
+   "name": "央视频",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/YangShiPin.png"
+  },
+  {
+   "name": "爱啪思道",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Asspp.png"
+  },
+  {
+   "name": "豆瓣",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/DouBan.png"
+  },
+  {
+   "name": "Talkatone",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Talkatone.png"
+  },
+  {
+   "name": "百词斩",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/BaiCiZhan.png"
+  },
+  {
+   "name": "饿了么",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/eleme.png"
+  },
+  {
+   "name": "Discord",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Discord.png"
+  },
+  {
+   "name": "猫耳FM",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/CatEarFM.png"
+  },
+  {
+   "name": "OKX",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/OKX.png"
+  },
+  {
+   "name": "Elk",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Elk.png"
+  },
+  {
+   "name": "PayPal",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/PayPal.png"
+  },
+  {
+   "name": "OneKey",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/OneKey.png"
+  },
+  {
+   "name": "Instagram",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Instagram.png"
+  },
+  {
+   "name": "X",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/X.png"
+  },
+  {
+   "name": "Signal",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Signal.png"
+  },
+  {
+   "name": "Yealico",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Yealico.png"
+  },
+  {
+   "name": "UpNote",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/UpNote.png"
+  },
+  {
+   "name": "giffgaff",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/giffgaff.png"
+  },
+  {
+   "name": "TapTap",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/TapTap.png"
+  },
+  {
+   "name": "DeepL",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/DeepL.png"
+  },
+  {
+   "name": "美团外卖",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/MeiTuanItakeaway.png"
+  },
+  {
+   "name": "Filen",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Filen.png"
+  },
+  {
+   "name": "彩云天气",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/ColorfulClouds.png"
+  },
+  {
+   "name": "彩云天气Pro",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/ColorfulCloudsPro.png"
+  },
+  {
+   "name": "Proton Calendar",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/ProtonCalendar.png"
+  },
+  {
+   "name": "Proton Drive",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/ProtonDrive.png"
+  },
+  {
+   "name": "Proton Mail",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/ProtonMail.png"
+  },
+  {
+   "name": "Proton Pass",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/ProtonPass.png"
+  },
+  {
+   "name": "Proton VPN",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/ProtonVPN.png"
+  },
+  {
+   "name": "视频盒子",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/AnyVideoBox.png"
+  },
+  {
+   "name": "盖得排行",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/GuideRank.png"
+  },
+  {
+   "name": "闲鱼",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/FleaMarket.png"
+  },
+  {
+   "name": "拼多多",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/PinDuoDuo.png"
+  },
+  {
+   "name": "网易大神",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/NetEaseGodlike.png"
+  },
+  {
+   "name": "深圳地铁",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/SZMetro.png"
+  },
+  {
+   "name": "淘票票",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Taopiaopiao.png"
+  },
+  {
+   "name": "百度地图",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/BaiduMap.png"
+  },
+  {
+   "name": "小蚕霸王餐",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/XiaoCan.png"
+  },
+  {
+   "name": "薄荷健康",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/BooHee.png"
+  },
+  {
+   "name": "脉脉",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/MaiMai.png"
+  },
+  {
+   "name": "网易有道词典",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/YoudaoDict.png"
+  },
+  {
+   "name": "美图秀秀",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/MeiTu.png"
+  },
+  {
+   "name": "555电影",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/555DY.png"
+  },
+  {
+   "name": "天气",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/AppleWeather.png"
+  },
+  {
+   "name": "1919",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/1919.png"
+  },
+  {
+   "name": "剑网三无界",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/SeasunJX3.png"
+  },
+  {
+   "name": "快手",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/KuaiShou.png"
+  },
+  {
+   "name": "Keep",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Keep.png"
+  },
+  {
+   "name": "123云盘",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/123NetWorkDisk.png"
+  },
+  {
+   "name": "红果短剧",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/PhoenixVideo.png"
+  },
+  {
+   "name": "汽水音乐",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/SodaMusic.png"
+  },
+  {
+   "name": "悟空浏览器",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/WukongBrowser.png"
+  },
+  {
+   "name": "美颜相机",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/MeituMYXJ.png"
+  },
+  {
+   "name": "有道翻译官",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/YoudaoTrans.png"
+  },
+  {
+   "name": "YY",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/YY_Voice.png"
+  },
+  {
+   "name": "顺丰速运",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/SF-Express.png"
+  },
+  {
+   "name": "健康160",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/91160.png"
+  },
+  {
+   "name": "掌上公交",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/SouguMyBus.png"
+  },
+  {
+   "name": "快递100",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/KuaiDi100.png"
+  },
+  {
+   "name": "成分喵",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/ChengFenMiao.png"
+  },
+  {
+   "name": "丰巢",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/FC_Box.png"
+  },
+  {
+   "name": "威锋",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/WPForum.png"
+  },
+  {
+   "name": "酷狗铃声",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/KGRing.png"
+  },
+  {
+   "name": "WPS",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/WPS.png"
+  },
+  {
+   "name": "FollowRSS",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/FollowRSS.png"
+  },
+  {
+   "name": "前程无忧",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/51Job.png"
+  },
+  {
+   "name": "智联招聘",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/ZhiLianZhaoPin.png"
+  },
+  {
+   "name": "美柚",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/MeetYou.png"
+  },
+  {
+   "name": "阅友",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Yueyou.png"
+  },
+  {
+   "name": "河马剧场",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/HMJC.png"
+  },
+  {
+   "name": "马蜂窝",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/MaFengWo.png"
+  },
+  {
+   "name": "向日葵",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/OraySunlogin.png"
+  },
+  {
+   "name": "一刻相册",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/BaiduPhoto.png"
+  },
+  {
+   "name": "Microsoft Copilot",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/MicrosoftCopilot.png"
+  },
+  {
+   "name": "Google Gemini",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/GoogleGemini.png"
+  },
+  {
+   "name": "快对",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/KuaiDuiZuoYe.png"
+  },
+  {
+   "name": "中华万年历",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/EtouchEcalendar.png"
+  },
+  {
+   "name": "比特球云盘",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/BitqiuPan.png"
+  },
+  {
+   "name": "墨迹天气",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/MojiWeather.png"
+  },
+  {
+   "name": "美食杰",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/MeiShiJie.png"
+  },
+  {
+   "name": "下厨房",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/XiaChuFang.png"
+  },
+  {
+   "name": "快影",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/KwaiVideoeditor.png"
+  },
+  {
+   "name": "直播吧",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Zhibo8.png"
+  },
+  {
+   "name": "瑞幸咖啡",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/LuckinCoffee.png"
+  },
+  {
+   "name": "韩小圈",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/HanXiaoQuan.png"
+  },
+  {
+   "name": "智慧苏州",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/SuZhouCitizenCard.png"
+  },
+  {
+   "name": "粉象生活",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/FenxiangLife.png"
+  },
+  {
+   "name": "催眠大师",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Hypnotist.png"
+  },
+  {
+   "name": "蜻蜓FM",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/QtingFM.png"
+  },
+  {
+   "name": "懒人听书",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/LazyAudio.png"
+  },
+  {
+   "name": "番茄畅听",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/NovelFM.png"
+  },
+  {
+   "name": "飞常准",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/FeeyoVeryZhunLITE.png"
+  },
+  {
+   "name": "KOOK",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/KOOK.png"
+  },
+  {
+   "name": "CC直播",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/CCLive.png"
+  },
+  {
+   "name": "帆书",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/KebidaDushu.png"
+  },
+  {
+   "name": "携程旅行",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Ctrip.png"
+  },
+  {
+   "name": "海螺AI",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/AIWanJuan.png"
+  },
+  {
+   "name": "DeepSeek",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/DeepSeek.png"
+  },
+  {
+   "name": "Grok",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Grok.png"
+  },
+  {
+   "name": "Kimi",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Kimi.png"
+  },
+  {
+   "name": "Mistral AI",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/MistralAI.png"
+  },
+  {
+   "name": "通义",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/TongYi.png"
+  },
+  {
+   "name": "智谱清言",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/ZhiPuChatGLM.png"
+  },
+  {
+   "name": "WPS文档",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/WPS_Documents.png"
+  },
+  {
+   "name": "腾讯文档",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/TXDocs.png"
+  },
+  {
+   "name": "小宇宙",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/CosmosPodcast.png"
+  },
+  {
+   "name": "叮咚买菜",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/DingdongMaicai.png"
+  },
+  {
+   "name": "Wind金融终端",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/WindInfo.png"
+  },
+  {
+   "name": "波点音乐",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/BodianMusic.png"
+  },
+  {
+   "name": "小店掌柜",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/ShopKeeperAdmin.png"
+  },
+  {
+   "name": "有道云笔记",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/YoudaoNote.png"
+  },
+  {
+   "name": "省钱快报",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/YueDanBa.png"
+  },
+  {
+   "name": "挖财记账",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/WaCaiJiZhang.png"
+  },
+  {
+   "name": "ZAKER",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/ZAKER.png"
+  },
+  {
+   "name": "比心",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Bixin.png"
+  },
+  {
+   "name": "得间小说",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/iReaderDejian.png"
+  },
+  {
+   "name": "一甜相机",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Yitian.png"
+  },
+  {
+   "name": "B612咔叽",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/SnowCamera.png"
+  },
+  {
+   "name": "无他相机",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/WutaCamera.png"
+  },
+  {
+   "name": "小米音箱",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/XiaomiSpeaker.png"
+  },
+  {
+   "name": "Dlabel云标签",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Dlabel.png"
+  },
+  {
+   "name": "米家",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/MiHome.png"
+  },
+  {
+   "name": "ReelShort",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/ReelShort.png"
+  },
+  {
+   "name": "贝壳找房",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Beike.png"
+  },
+  {
+   "name": "万年历",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/iReaderCityZHWNL.png"
+  },
+  {
+   "name": "Speedtest",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/OoklaSpeedtest.png"
+  },
+  {
+   "name": "看天",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Kantian.png"
+  },
+  {
+   "name": "胖乖生活",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/PangguaiLife.png"
+  },
+  {
+   "name": "掌阅",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/iReader.png"
+  },
+  {
+   "name": "Foodie",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Foodie.png"
+  },
+  {
+   "name": "微脉圈",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Weimai.png"
+  },
+  {
+   "name": "TeraBox",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/TeraBox.png"
+  },
+  {
+   "name": "大麦",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Damai.png"
+  },
+  {
+   "name": "掌上英雄联盟",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/LOL_Bible.png"
+  },
+  {
+   "name": "掌上无畏契约",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/ValorantBible.png"
+  },
+  {
+   "name": "掌上穿越火线",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/CF_Bible.png"
+  },
+  {
+   "name": "王者营地",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/HonorOfKingsGameHelper.png"
+  },
+  {
+   "name": "和平营地",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/PUBGMHD_Bible.png"
+  },
+  {
+   "name": "米游社",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/miHoYoBBS.png"
+  },
+  {
+   "name": "美丽修行",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Meizhixiuxing.png"
+  },
+  {
+   "name": "库街区",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/KuroBBS.png"
+  },
+  {
+   "name": "YY语音",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/YYVoiceTool.png"
+  },
+  {
+   "name": "Oopz",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Oopz.png"
+  },
+  {
+   "name": "豆瓣阅读",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/DoubanRead.png"
+  },
+  {
+   "name": "飞猪旅行",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/TaobaoTravel.png"
+  },
+  {
+   "name": "京东外卖",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/JDWaimai.png"
+  },
+  {
+   "name": "人人追剧",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/EveryoneVideo.png"
+  },
+  {
+   "name": "DREAME",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/DREAME.png"
+  },
+  {
+   "name": "得物",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Dewu.png"
+  },
+  {
+   "name": "最美壁纸",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/BestWall.png"
+  },
+  {
+   "name": "百度文库",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/BaiduWenku.png"
+  },
+  {
+   "name": "萝卜快跑",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/RoboTaxi.png"
+  },
+  {
+   "name": "滴答出行",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/DidaPincheTaxi.png"
+  },
+  {
+   "name": "小桔充电",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/XiaojukejiCharge.png"
+  },
+  {
+   "name": "特来电",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/GotoCharge.png"
+  },
+  {
+   "name": "RQrun",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/RQrun.png"
+  },
+  {
+   "name": "DigitalHeartbeat",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/DigitalHeartbeat.png"
+  },
+  {
+   "name": "夸克扫描王",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/QuarkScanking.png"
+  },
+  {
+   "name": "智行火车票",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/ZhixingHC.png"
+  },
+  {
+   "name": "萌娘百科",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/MoeGirlWiki.png"
+  },
+  {
+   "name": "触站",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Chuzhan.png"
+  },
+  {
+   "name": "图怪兽",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/TuGuaiShou.png"
+  },
+  {
+   "name": "Roborock",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Roborock.png"
+  },
+  {
+   "name": "酷狗概念版",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/KuGouYouth.png"
+  },
+  {
+   "name": "云鲸智能",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/NarwelRobots.png"
+  },
+  {
+   "name": "ECOVACS HOME",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/EcovacsHome.png"
+  },
+  {
+   "name": "医考帮",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/YiKaoBang.png"
+  },
+  {
+   "name": "盒马",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/MrHema.png"
+  },
+  {
+   "name": "Tumblr",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Tumblr.png"
+  },
+  {
+   "name": "小睡眠",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/HeartideBrainWave.png"
+  },
+  {
+   "name": "纷玩岛",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/LiveLab.png"
+  },
+  {
+   "name": "Pinterest",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Pinterest.png"
+  },
+  {
+   "name": "完美世界电竞",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/PerfectWorldEsport.png"
+  },
+  {
+   "name": "华尔街见闻",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/FinanceNews.png"
+  },
+  {
+   "name": "金十数据",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Jin10Data.png"
+  },
+  {
+   "name": "他趣",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Taqu.png"
+  },
+  {
+   "name": "财联社",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/CaiLianShe.png"
+  },
+  {
+   "name": "36氪",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/36Kr.png"
+  },
+  {
+   "name": "虎嗅",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Huxiu.png"
+  },
+  {
+   "name": "两步路户外助手",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/2bulu.png"
+  },
+  {
+   "name": "行者户外",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/OnTheWay.png"
+  },
+  {
+   "name": "蜗牛睡眠",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/SnailSleep.png"
+  },
+  {
+   "name": "陌陌",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/MOMO.png"
+  },
+  {
+   "name": "南网在线",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/CSG.png"
+  },
+  {
+   "name": "测测",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Cece.png"
+  },
+  {
+   "name": "沃尔玛",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Walmart.png"
+  },
+  {
+   "name": "摩天轮",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/FerrisWheel.png"
+  },
+  {
+   "name": "华住会",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/HantingHotels.png"
+  },
+  {
+   "name": "Hong Kong Toolbar",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/HongKongToolbar.png"
+  },
+  {
+   "name": "超级课程表",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/MyFriday.png"
+  },
+  {
+   "name": "天猫校园",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/TmallCampus.png"
+  },
+  {
+   "name": "学习通",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/ChaoXingStudy.png"
+  },
+  {
+   "name": "天气预报",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/iReaderCityWeather.png"
+  },
+  {
+   "name": "中国天气",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/WeatherChina.png"
+  },
+  {
+   "name": "挖财记账",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Wacai.png"
+  },
+  {
+   "name": "百度翻译",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/BaiduTranslate.png"
+  },
+  {
+   "name": "天天跳绳",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/CrazyRope.png"
+  },
+  {
+   "name": "凤凰新闻",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/ifengNews.png"
+  },
+  {
+   "name": "WakeUp课程表",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/WakeupSchedule.png"
+  },
+  {
+   "name": "慧生活798",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/SmartLife.png"
+  },
+  {
+   "name": "易校园",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/YiSchool.png"
+  },
+  {
+   "name": "排班日历",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/AxWorkSchedule.png"
+  },
+  {
+   "name": "e充电",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/EasyCharge.png"
+  },
+  {
+   "name": "看家王",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/ChatCam.png"
+  },
+  {
+   "name": "天气通",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/TianQiTong.png"
+  },
+  {
+   "name": "每日赛车",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/MeiRiSaiChe.png"
+  },
+  {
+   "name": "大姨妈月经期助手",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Dayima.png"
+  },
+  {
+   "name": "小白智慧打印",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/XiaobaiPrint.png"
+  },
+  {
+   "name": "海雀",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/AlcidaeVideo.png"
+  },
+  {
+   "name": "创维智慧云",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/SkyworthDigitalPicamera.png"
+  },
+  {
+   "name": "OKOK",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/OKOK.png"
+  },
+  {
+   "name": "车来了",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Chelaile.png"
+  },
+  {
+   "name": "好轻",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/YunmaiScale.png"
+  },
+  {
+   "name": "多屏互动",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/TCLnScreen.png"
+  },
+  {
+   "name": "马克水印相机",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/marki.png"
+  },
+  {
+   "name": "联掌门户",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/LZMH.png"
+  },
+  {
+   "name": "Sofascore",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Sofascore.png"
+  },
+  {
+   "name": "DJ多多",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/DjDuoDuo.png"
+  },
+  {
+   "name": "摩托范",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/MotorFans.png"
+  },
+  {
+   "name": "5EPlay",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/5EPlay.png"
+  },
+  {
+   "name": "微店",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Weidian.png"
+  },
+  {
+   "name": "亲宝宝",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Qbb.png"
+  },
+  {
+   "name": "新浪财经",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/SinaStock.png"
+  },
+  {
+   "name": "PICOOC",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/PICOOC.png"
+  },
+  {
+   "name": "最美壁纸",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/iWallBiZhi.png"
+  },
+  {
+   "name": "比心",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Bixin-2.png"
+  },
+  {
+   "name": "口袋壁纸",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/ShoujiDesk.png"
+  },
+  {
+   "name": "闪动校园",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/ShandongSchool.png"
+  },
+  {
+   "name": "RevenueCat",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/RevenueCat.png"
+  },
+  {
+   "name": "腾讯广告",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/TencentAd.png"
+  },
+  {
+   "name": "字节跳动广告",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/ByteDanceAd.png"
+  },
+  {
+   "name": "App Store",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/AppStore.png"
+  },
+  {
+   "name": "BoxJS",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/BoxJS.png"
+  },
+  {
+   "name": "DNS防泄露",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Prevent_DNS_Leaks.png"
+  },
+  {
+   "name": "HTTPDNS",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/HTTPDNS.png"
+  },
+  {
+   "name": "节点检测工具",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Node_detection_tool.png"
+  },
+  {
+   "name": "Script-Hub",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Script-Hub.png"
+  },
+  {
+   "name": "Sub-Store",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Sub-Store.png"
+  },
+  {
+   "name": "Switch",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Switch.png"
+  },
+  {
+   "name": "可莉",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/KeLee.png"
+  },
+  {
+   "name": "广告拦截",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/RemoveAds.png"
+  },
+  {
+   "name": "远程资源转换器",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/RemoteResourceConverter.png"
+  },
+  {
+   "name": "银行",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/Bank.png"
+  },
+  {
+   "name": "WebDAV",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/WebDAV.png"
+  },
+  {
+   "name": "IPATool",
+   "url": "https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/icons/kelee/IPATool.png"
+  }
+ ]
+}

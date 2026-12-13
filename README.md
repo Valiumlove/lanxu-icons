@@ -24,7 +24,7 @@
 | Forward | ginibond | 565 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/ginibond-forward.json) |
 | 合集 | ginibond | 843 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/ginibond-collection.json) |
 | Emby | ginibond | 492 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/ginibond-emby.json) |
-| Qure 彩色 | Koolson/Qure | 310 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/qure-color.json) |
+| Qure 彩色 | Koolson/Qure | 348 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/qure-color.json) |
 | Qure 浅色 | Koolson/Qure | 319 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/qure-light.json) |
 | Qure Mini | Koolson/Qure | 347 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/qure-mini.json) |
 | Orz-3 彩色 A | Orz-3/mini | 60 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/orz3-mini-color.json) |
@@ -35,8 +35,11 @@
 | WHATSINStash | shindgewongxj/WHATSINStash | 114 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/whatsinstash.json) |
 | Semporia 手绘 | Semporia/Hand-Painted-icon | 378 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/semporia.json) |
 | TheMagic | Twoandz9/TheMagic-Icons | 124 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/themagic.json) |
+| Lanxu lige 图标 | lige47 | 748 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/lige47.json) |
+| Lanxu fmz 图标库 | fmz200/wool_scripts | 2291 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/fmz200.json) |
+| Lanxu 可莉图标 | luestr/IconResource | 389 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/kelee.json) |
 
-共 20 套、4267 个图标 · 更新于 2026-12-12
+共 23 套、7733 个图标 · 更新于 2026-12-13
 <!-- SETS:END -->
 
 ## 同步与完整性

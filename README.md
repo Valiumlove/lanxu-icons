@@ -35,7 +35,7 @@
 | WHATSINStash | shindgewongxj/WHATSINStash | 114 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/whatsinstash.json) |
 | Semporia 手绘 | Semporia/Hand-Painted-icon | 378 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/semporia.json) |
 | TheMagic | Twoandz9/TheMagic-Icons | 124 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/themagic.json) |
-| Lanxu lige 图标 | lige47 | 748 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/lige47.json) |
+| 离歌图标 | lige47 | 748 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/lige47.json) |
 | 乱七八糟图标 | fmz200/wool_scripts | 2291 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/fmz200.json) |
 | Lanxu 应用图标 | luestr/IconResource | 389 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/kelee.json) |
 

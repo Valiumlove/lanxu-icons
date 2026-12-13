@@ -1,0 +1,20 @@
+name: import-icons
+on:
+  push:
+    paths: ['lanxu-icons-add.zip']
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip and commit
+        run: |
+          unzip -o lanxu-icons-add.zip
+          rm lanxu-icons-add.zip .github/workflows/import-icons.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "新增 Lanxu lige/fmz/可莉图标集，Qure 彩色补全 348" || echo "nothing to commit"
+          git push

@@ -1,10 +1,10 @@
-name: 同步图标集镜像
+name: 重建图标集索引
 on:
   workflow_dispatch:
 permissions:
   contents: write
 concurrency:
-  group: sync-icons
+  group: rebuild-icons
   cancel-in-progress: false
 jobs:
   build:
@@ -14,7 +14,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-      - name: 构建镜像
+      - name: 重建索引
         run: node scripts/build.mjs
       - name: 提交更新
         run: |
@@ -24,6 +24,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "无变化，跳过提交"
           else
-            git commit -m "chore: 同步图标集镜像 $(date -u +%F)"
+            git commit -m "chore: 重建图标集索引 $(date -u +%F)"
             git push
           fi

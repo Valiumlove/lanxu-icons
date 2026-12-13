@@ -1,7 +1,7 @@
 name: import-icons
 on:
   push:
-    paths: ['lanxu-icons-add.zip']
+    paths: ['part-*']
 permissions:
   contents: write
 jobs:
@@ -9,10 +9,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Unzip and commit
+      - name: Reassemble and import
         run: |
+          ls part-* | wc -l
+          if [ "$(ls part-* | wc -l)" -lt 3 ]; then echo "waiting for all parts"; exit 0; fi
+          cat part-* > lanxu-icons-add.zip
           unzip -o lanxu-icons-add.zip
-          rm lanxu-icons-add.zip .github/workflows/import-icons.yml
+          rm lanxu-icons-add.zip part-* .github/workflows/import-icons.yml
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A

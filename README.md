@@ -38,8 +38,9 @@
 | 离歌图标 | Valiumlove | 748 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/lige47.json) |
 | 乱七八糟图标 | Valiumlove | 2291 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/fmz200.json) |
 | 应用图标 | Valiumlove | 389 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/kelee.json) |
+| Qure SVG | Valiumlove | 6076 | [订阅链接](https://raw.githubusercontent.com/Valiumlove/lanxu-icons/main/sets/qure-svg.json) |
 
-共 23 套、7733 个图标 · 更新于 2026-12-13
+共 24 套、13809 个图标 · 更新于 2026-12-14
 <!-- SETS:END -->
 
 ## 说明
